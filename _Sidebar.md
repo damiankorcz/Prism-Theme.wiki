@@ -1,1 +1,1 @@
-test
+[Home](https://github.com/damiankorcz/Prism-Theme/wiki)
