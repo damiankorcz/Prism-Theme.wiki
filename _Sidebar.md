@@ -4,20 +4,20 @@
 
 ## 🪄 Style Settings Options
 ### 📝 Editor
-> Fonts <br/>
-> Headers <br/>
-> Mark Highlights <br/>
-> Graph View
+> [Fonts](https://github.com/damiankorcz/Prism-Theme/wiki/Fonts) <br/>
+> [Headers](https://github.com/damiankorcz/Prism-Theme/wiki/Headers) <br/>
+> [Mark Highlights](https://github.com/damiankorcz/Prism-Theme/wiki/Mark-Highlights) <br/>
+> [Graph View](https://github.com/damiankorcz/Prism-Theme/wiki/Graph-View)
 
 
 ### 👤 User Interface
-> Accent Colors and Styles <br/>
-> Background Options <br/>
-> Window Adjustments <br/>
-> Sidebar Elements <br/>
-> Titlebar <br/>
-> Status Bar <br/>
-> Scrollbar
+> [Accent Colors and Styles](https://github.com/damiankorcz/Prism-Theme/wiki/Accent-Colors-and-Styles) <br/>
+> [Background Options](https://github.com/damiankorcz/Prism-Theme/wiki/Background-Options) <br/>
+> [Window Adjustments](https://github.com/damiankorcz/Prism-Theme/wiki/Window-Adjustments) <br/>
+> [Sidebar Elements](https://github.com/damiankorcz/Prism-Theme/wiki/Sidebar-Elements) <br/>
+> [Titlebar](https://github.com/damiankorcz/Prism-Theme/wiki/Titlebar) <br/>
+> [Status Bar](https://github.com/damiankorcz/Prism-Theme/wiki/Status-Bar) <br/>
+> [Scrollbar](https://github.com/damiankorcz/Prism-Theme/wiki/Scrollbar)
 
 ### 🔌 Plugins
 > [Kanban](https://github.com/damiankorcz/Prism-Theme/wiki/Kanban) <br/>
