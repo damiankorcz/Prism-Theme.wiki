@@ -1,5 +1,6 @@
 # 📖 Prism Theme Wiki
 > [Home](https://github.com/damiankorcz/Prism-Theme/wiki) <br/>
+> [Plugins Supported](https://github.com/damiankorcz/Prism-Theme/wiki/Plugins-Supported) <br/>
 > [Changelog](https://github.com/damiankorcz/Prism-Theme/wiki/Changelog) <br/>
 
 ## 🪄 Style Settings Options
