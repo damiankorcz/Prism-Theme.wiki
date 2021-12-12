@@ -9,3 +9,5 @@
 ### | User Interface
 
 ### | Plugins
+[Kanban](https://github.com/damiankorcz/Prism-Theme/wiki/Kanban)
+[Advanced Tables](https://github.com/damiankorcz/Prism-Theme/wiki/Advanced-Tables)
