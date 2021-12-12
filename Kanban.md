@@ -1,0 +1,1 @@
+Mgmeyers' Obsidian Kanban Plugin available at: https://github.com/mgmeyers/obsidian-kanban
