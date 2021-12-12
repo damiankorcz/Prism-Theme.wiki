@@ -4,14 +4,13 @@
 > [Changelog](https://github.com/damiankorcz/Prism-Theme/wiki/Changelog) <br/>
 
 ## 🪄 Style Settings Options
-### 📝 Editor
+#### 📝 Editor
 > [Fonts](https://github.com/damiankorcz/Prism-Theme/wiki/Fonts) <br/>
 > [Headers](https://github.com/damiankorcz/Prism-Theme/wiki/Headers) <br/>
 > [Mark Highlights](https://github.com/damiankorcz/Prism-Theme/wiki/Mark-Highlights) <br/>
 > [Graph View](https://github.com/damiankorcz/Prism-Theme/wiki/Graph-View)
 
-
-### 👤 User Interface
+#### 👤 User Interface
 > [Accent Colors and Styles](https://github.com/damiankorcz/Prism-Theme/wiki/Accent-Colors-and-Styles) <br/>
 > [Background Options](https://github.com/damiankorcz/Prism-Theme/wiki/Background-Options) <br/>
 > [Window Adjustments](https://github.com/damiankorcz/Prism-Theme/wiki/Window-Adjustments) <br/>
@@ -20,6 +19,6 @@
 > [Status Bar](https://github.com/damiankorcz/Prism-Theme/wiki/Status-Bar) <br/>
 > [Scrollbar](https://github.com/damiankorcz/Prism-Theme/wiki/Scrollbar)
 
-### 🔌 Plugins
+#### 🔌 Plugins
 > [Kanban](https://github.com/damiankorcz/Prism-Theme/wiki/Kanban) <br/>
 > [Advanced Tables](https://github.com/damiankorcz/Prism-Theme/wiki/Advanced-Tables)
