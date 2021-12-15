@@ -7,7 +7,7 @@
 ### 📝 Editor
 > [Fonts](https://github.com/damiankorcz/Prism-Theme/wiki/Fonts) <br/>
 > [Headers](https://github.com/damiankorcz/Prism-Theme/wiki/Headers) <br/>
-> [Mark Highlights](https://github.com/damiankorcz/Prism-Theme/wiki/Mark-Highlights) <br/>
+> [Mark Highlight](https://github.com/damiankorcz/Prism-Theme/wiki/Mark-Highlight-(-mark-)) <br/>
 > [Graph View](https://github.com/damiankorcz/Prism-Theme/wiki/Graph-View)
 
 ### 👤 User Interface
