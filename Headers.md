@@ -1,6 +1,7 @@
 # Header Font Size
-Customisation options for the Headers (H1 - H6).
-
+|  Option | Screenshot | Description |
+|---------|------------|-------------|
+| **Header Font Size (em)** | ![image](https://user-images.githubusercontent.com/7290097/147277506-e27254fd-47aa-4d8f-bf7e-c7f2ca1d6838.png) | By default, the fonts are setup to decrease in size by `0.2em`; starting with Header 1 (H1) at `2em` and ending with Header 6 (H6) at `1em`.  |
 # Light Theme / Dark Theme
 
 ## Header Background Width Style
@@ -43,25 +44,40 @@ Each header has the same style options for independent customisation
 ### Header Text
 |  Option | Notes | 
 |---------|-------|
-| **Text Color Preset** | 1. `Light` and `Dark` options help with contrasting the text against a coloured background.<br /> 2. `UI Accent Color` option will inherit the color used by the UI Accent color and automatically change when you adjust that option. This includes the custom colour selected there. <br /> 3. The 10 preset colors are a darker shade so if you select the same preset color for text, background and border it will look correct.  |
-| **Text Custom Color** |  |
-| **Text Opacity (%)** |  |
+| **Text Color Preset** | 1. `Light` and `Dark` options help with contrasting the text against a coloured background. <br /> 2. `UI Accent Color` option will inherit the color used by the UI Accent Color and automatically change according to the selected option. This includes the custom colour selected there. <br /> 3. The 10 preset colors are a darker shade so if you select the same preset color for text, background and border it will look correct.  |
+| **Text Custom Color** | Make sure you selected `Custom` in the corresponding header's Text Color Preset option for this to work. This option allows you to pick your own custom color used for the text. |
+| **Text Opacity (%)** | This option controls the opacity of the text. It works on any option selected in the Text Color Preset. |
 
 
 ### Header Background
 |  Option | Notes | 
 |---------|-------|
-| **Background Style** |  |
-| **Background Color Preset** |  |
-| **Background Custom Color** |  |
-| **Background Opacity (%)** |  |
+| **Background Style** | 1. `None` option disables the background and `Solid` enables a solid color background. <br /> 2. Make sure to set this setting to `None` along with the same setting for the Border to disable the padding around the text if you want to have just the text styled and have it align with other text on the page. |
+| **Background Color Preset** | `UI Accent Color` option will inherit the color used by the UI Accent Color and automatically change according to the selected option. This includes the custom colour selected there. |
+| **Background Custom Color** | Make sure you selected `Custom` in the corresponding header's Background Color Preset option for this to work. This option allows you to pick your own custom color used for the Background. |
+| **Background Opacity (%)** | This option controls the opacity of the Background. It works on any option selected in the Background Color Preset. |
 
 
 ### Header Border
+
+|  Option | Notes |
+|---------|-------|
+| **Border Style** | Make sure to set this setting to `None` along with the same setting for the Background to disable the padding around the text if you want to have just the text styled and have it align with other text on the page. |
+
+|  **Option** | **Screenshot** |
+|-------------|----------------|
+| **None** | ![None](https://user-images.githubusercontent.com/7290097/147282859-80e44ee5-cde7-4223-8853-270d9d03b6f5.png) |
+| **Solid** | ![Solid](https://user-images.githubusercontent.com/7290097/147282926-44fa4be9-06be-4cdd-ad76-1755e59f90d8.png) |
+| **Dotted** | ![Dotted](https://user-images.githubusercontent.com/7290097/147282959-280c1e5d-e366-490a-96f9-b8b2076a943d.png) |
+| **Dashed** | ![Dashed](https://user-images.githubusercontent.com/7290097/147282998-af4f43f2-4fc3-45ba-b93a-24b8d3bdf2d9.png) |
+| **Solid Underline** | ![Solid Underline](https://user-images.githubusercontent.com/7290097/147283051-3bd3dc4b-fb3b-4299-afe6-1fd7a5d5cc67.png) |
+| **Dotted Underline** | ![Dotted Underline](https://user-images.githubusercontent.com/7290097/147283081-72c17280-31d5-4a4c-a8c4-7cca381e5d1a.png) |
+| **Dashed Underline** | ![Dashed Underline](https://user-images.githubusercontent.com/7290097/147283133-591a0a29-8d30-4c56-976a-912e22ce5ac9.png) |
+
+
 |  Option | Notes | 
 |---------|-------|
-| **Border Style** |  |
-| **Border Color Preset** |  |
-| **Border Custom Color** |  |
-| **Border Width (px)** |  |
-| **Border Opacity (%)** |  |
+| **Border Color Preset** | `UI Accent Color` option will inherit the color used by the UI Accent Color and automatically change according to the selected option. This includes the custom colour selected there. |
+| **Border Custom Color** | Make sure you selected `Custom` in the corresponding header's Border Color Preset option for this to work. This option allows you to pick your own custom color used for the Border.  |
+| **Border Width (px)** | Adjusts the thickness of the border. |
+| **Border Opacity (%)** | This option controls the opacity of the Border. It works on any option selected in the Border Color Preset. |
