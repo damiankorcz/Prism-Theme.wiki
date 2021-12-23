@@ -1,9 +1,9 @@
-## Header Font Size
+# Header Font Size
 Customisation options for the Headers (H1 - H6).
 
-## Light Theme / Dark Theme
+# Light Theme / Dark Theme
 
-### Header Background Width Style
+## Header Background Width Style
 
 |  Option | Screenshot | Description |
 |---------|------------|-------------|
@@ -11,7 +11,7 @@ Customisation options for the Headers (H1 - H6).
 | **Fit Content** | ![Fit Content](https://user-images.githubusercontent.com/7290097/147256150-71129fd2-0f12-4383-98cf-d3051ec4a0f7.png) | Adjusts the background/border to wrap around the text. |
 
 
-### Header Text Horizontal Alignment
+## Header Text Horizontal Alignment
 
 |  Option | Screenshot | 
 |---------|------------|
@@ -20,7 +20,7 @@ Customisation options for the Headers (H1 - H6).
 | **Right**  | ![image](https://user-images.githubusercontent.com/7290097/147257340-dc25e653-5b90-4b42-84fb-6f8b99c54458.png) |
 
 
-### Header Background Horizontal Alignment
+## Header Background Horizontal Alignment
 
 |  Option | Screenshot | 
 |---------|------------|
@@ -29,7 +29,7 @@ Customisation options for the Headers (H1 - H6).
 | **Right**  | ![image](https://user-images.githubusercontent.com/7290097/147258054-87496279-5287-4824-af7e-c000548005ce.png) |
 
 
-### Header Header Border Radius
+## Header Header Border Radius
 
 |  Option | Screenshot | 
 |---------|------------|
@@ -37,10 +37,10 @@ Customisation options for the Headers (H1 - H6).
 | **Squared** | ![image](https://user-images.githubusercontent.com/7290097/147261146-cfcc6666-92a0-43bd-a347-59f41f75b14d.png) |
 
 
-### Header Style
+## Header Style
 Each header has the same style options for independent customisation
 
-#### Header Text
+### Header Text
 |  Option | Notes | 
 |---------|-------|
 | **Text Color Preset** | 1. `Light` and `Dark` options help with contrasting the text against a coloured background.<br /> 2. `UI Accent Color` option will inherit the color used by the UI Accent color and automatically change when you adjust that option. This includes the custom colour selected there. <br /> 3. The 10 preset colors are a darker shade so if you select the same preset color for text, background and border it will look correct.  |
@@ -48,7 +48,7 @@ Each header has the same style options for independent customisation
 | **Text Opacity (%)** |  |
 
 
-#### Header Background
+### Header Background
 |  Option | Notes | 
 |---------|-------|
 | **Background Style** |  |
@@ -57,7 +57,7 @@ Each header has the same style options for independent customisation
 | **Background Opacity (%)** |  |
 
 
-#### Header Border
+### Header Border
 |  Option | Notes | 
 |---------|-------|
 | **Border Style** |  |
