@@ -4,7 +4,7 @@
 | **Header Font Size (em)** | ![image](https://user-images.githubusercontent.com/7290097/147277506-e27254fd-47aa-4d8f-bf7e-c7f2ca1d6838.png) | By default, the fonts are setup to decrease in size by `0.2em`; starting with Header 1 (H1) at `2em` and ending with Header 6 (H6) at `1em`.  |
 # Light Theme / Dark Theme
 
-## Header Background Width Style
+### Header Background Width Style
 
 |  Option | Screenshot | Description |
 |---------|------------|-------------|
@@ -12,7 +12,7 @@
 | **Fit Content** | ![Fit Content](https://user-images.githubusercontent.com/7290097/147256150-71129fd2-0f12-4383-98cf-d3051ec4a0f7.png) | Adjusts the background/border to wrap around the text. |
 
 
-## Header Text Horizontal Alignment
+### Header Text Horizontal Alignment
 
 |  Option | Screenshot | 
 |---------|------------|
@@ -21,7 +21,7 @@
 | **Right**  | ![image](https://user-images.githubusercontent.com/7290097/147257340-dc25e653-5b90-4b42-84fb-6f8b99c54458.png) |
 
 
-## Header Background Horizontal Alignment
+### Header Background Horizontal Alignment
 
 |  Option | Screenshot | 
 |---------|------------|
@@ -30,7 +30,7 @@
 | **Right**  | ![image](https://user-images.githubusercontent.com/7290097/147258054-87496279-5287-4824-af7e-c000548005ce.png) |
 
 
-## Header Header Border Radius
+### Header Header Border Radius
 
 |  Option | Screenshot | 
 |---------|------------|
@@ -39,7 +39,7 @@
 
 
 ## Header Style
-Each header has the same style options for independent customisation
+Each header has it's own set of style options listed bellow for independent customisation.
 
 ### Header Text
 |  Option | Notes | 
