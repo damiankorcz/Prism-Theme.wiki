@@ -1,4 +1,3 @@
-# Fonts
 Define the fonts used around Obsidian. The fonts embedded inside the theme's CSS are Source Sans Pro and IBM Plex Mono. You can change the fonts used with the following options: 
 
 |  Option | Notes | 
