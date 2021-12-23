@@ -1,4 +1,4 @@
-Define the fonts used around Obsidian. The fonts embedded inside the theme's CSS are Source Sans Pro and IBM Plex Mono. You can change the fonts used with the following options: 
+Define the fonts used around Obsidian. The fonts embedded inside the theme's CSS are `Source Sans Pro` and `IBM Plex Mono`. The formatting of the font names follows the [CSS font-family property](https://www.w3schools.com/cssref/pr_font_font-family.asp).
 
 |  Option | Notes | 
 |---------|------------|
