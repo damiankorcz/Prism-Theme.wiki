@@ -81,3 +81,17 @@ Each header has it's own set of style options listed bellow for independent cust
 | **Border Custom Color** | Make sure you selected `Custom` in the corresponding header's Border Color Preset option for this to work. This option allows you to pick your own custom color used for the Border.  |
 | **Border Width (px)** | Adjusts the thickness of the border. |
 | **Border Opacity (%)** | This option controls the opacity of the Border. It works on any option selected in the Border Color Preset. |
+
+# Header Styling Examples
+
+![image](https://user-images.githubusercontent.com/7290097/147293336-d2491481-2eac-415f-9650-63d32f599254.png) <br />
+![image](https://user-images.githubusercontent.com/7290097/147293398-c367a513-0bb0-4d07-b0e3-4a08d2b02b05.png) <br />
+![image](https://user-images.githubusercontent.com/7290097/147293673-b9885af3-1267-4b71-a9c9-d8c62a602ca6.png) <br />
+![image](https://user-images.githubusercontent.com/7290097/147293795-a3187561-c18e-4b96-8c38-ec774fd98128.png) <br />
+![image](https://user-images.githubusercontent.com/7290097/147292967-fd33c00c-f85f-46b8-88cb-5900d0824e4d.png) <br />
+![image](https://user-images.githubusercontent.com/7290097/147293019-91f0fda0-6ea6-4321-8817-f25695f93901.png) <br />
+![image](https://user-images.githubusercontent.com/7290097/147293134-e478fb61-f15f-4108-9710-2a6c61681640.png) <br />
+![image](https://user-images.githubusercontent.com/7290097/147293199-1b16d5f4-d5e1-4afe-84cd-35cdec11f937.png)
+
+Header Text, Background and Border syncing up to the UI Accent Color Preset <br />
+![2021-12-23_21-49-20](https://user-images.githubusercontent.com/7290097/147294182-ae97ebe6-7578-49e9-8e0c-dc54fd78c402.gif)
