@@ -1,0 +1,183 @@
+= Tab Label =
+== Left/Right Sidebar Tab Label Alignment ==
+{|
+|colspan="3"|'''Notes'''
+|-
+|colspan="3"|
+|-
+! style="text-align:center;"|'''Left'''
+! style="text-align:center;"|'''Center'''
+! style="text-align:center;"|'''Right'''
+|-
+! style="text-align:center;"|[[|alt=Left]]
+! style="text-align:center;"|[[|alt=Center]]
+! style="text-align:center;"|[[|alt=Right]]
+|}
+
+----
+
+= Nav Header =
+== Left/Right Sidebar Nav Header Position ==
+{|
+|colspan="2"|'''Notes'''
+|-
+|colspan="2"|
+|-
+! style="text-align:center;"|'''Top'''
+! style="text-align:center;"|'''Bottom'''
+|-
+! style="text-align:center;"|[[|alt=Top]]
+! style="text-align:center;"|[[|alt=Bottom]]
+|}
+
+== Left/Right Sidebar Nav Header Alignment ==
+{|
+|colspan="3"|'''Notes'''
+|-
+|colspan="3"|
+|-
+! style="text-align:center;"|'''Left'''
+! style="text-align:center;"|'''Center'''
+! style="text-align:center;"|'''Right'''
+|-
+! style="text-align:center;"|[[|alt=Left]]
+! style="text-align:center;"|[[|alt=Center]]
+! style="text-align:center;"|[[|alt=Right]]
+|}
+
+----
+
+= File Explorer =
+== File Explorer Text Wrap ==
+{|
+|colspan="2"|'''Notes'''
+|-
+|colspan="2"|
+|-
+! style="text-align:center;"|'''Off'''
+! style="text-align:center;"|'''On'''
+|-
+! style="text-align:center;"|[[|alt=Off]]
+! style="text-align:center;"|[[|alt=On]]
+|}
+
+<br />
+
+== File Explorer Vertical Lines (Relationship Lines) ==
+{|
+|colspan="2"|'''Notes'''
+|-
+|colspan="2"|
+|-
+! style="text-align:center;"|'''Off'''
+! style="text-align:center;"|'''On'''
+|-
+! style="text-align:center;"|[[|alt=Off]]
+! style="text-align:center;"|[[|alt=On]]
+|}
+
+<br />
+
+== File Explorer Vertical Lines Width (px) ==
+{|
+|colspan="2"|'''Notes'''
+|-
+|colspan="2"|
+|}
+
+<br />
+
+== Custom Vault Banner ==
+=== Enable Custom Vault Banner ===
+{|
+|colspan="2"|'''Notes'''
+|-
+|colspan="2"|
+|-
+! style="text-align:center;"|'''Off'''
+! style="text-align:center;"|'''On'''
+|-
+! style="text-align:center;"|[[|alt=Off]]
+! style="text-align:center;"|[[|alt=On]]
+|}
+
+<br />
+
+=== Custom Vault Banner Alignment ===
+{|
+|colspan="3"|'''Notes'''
+|-
+|colspan="3"|
+|}
+
+<br />
+
+=== Custom Vault Banner Order ===
+{|
+|colspan="2"|'''Notes'''
+|-
+|colspan="2"|
+|}
+
+<br />
+
+=== Custom Vault Banner Sticky ===
+{|
+|colspan="2"|'''Notes'''
+|-
+|colspan="2"|
+|}
+
+<br />
+
+=== Vault Banner Icon (URL) ===
+{|
+|colspan="2"|'''Notes'''
+|-
+|colspan="2"|
+|}
+
+<br />
+
+
+----
+
+= Outline =
+== Outline Text Wrap ==
+{|
+|colspan="2"|'''Notes'''
+|-
+|colspan="2"|
+|-
+! style="text-align:center;"|'''Off'''
+! style="text-align:center;"|'''On'''
+|-
+! style="text-align:center;"|[[|alt=Off]]
+! style="text-align:center;"|[[|alt=On]]
+|}
+
+<br />
+
+== Outline Vertical Lines (Relationship Lines) ==
+{|
+|colspan="2"|'''Notes'''
+|-
+|colspan="2"|
+|-
+! style="text-align:center;"|'''Off'''
+! style="text-align:center;"|'''On'''
+|-
+! style="text-align:center;"|[[|alt=Off]]
+! style="text-align:center;"|[[|alt=On]]
+|}
+
+<br />
+
+== Outline Vertical Lines (Relationship Lines) ==
+{|
+|colspan="2"|'''Notes'''
+|-
+|colspan="2"|
+|}
+
+
