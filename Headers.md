@@ -1,68 +1,91 @@
 # Header Font Size
-|  Option | Screenshot | Description |
-|---------|------------|-------------|
-| **Header Font Size (em)** | ![image](https://user-images.githubusercontent.com/7290097/147277506-e27254fd-47aa-4d8f-bf7e-c7f2ca1d6838.png) | By default, the fonts are setup to decrease in size by `0.2em`; starting with Header 1 (H1) at `2em` and ending with Header 6 (H6) at `1em`.  |
+|  Option | Screenshot |
+|---------|------------|
+| **Header Font Size (em)** | ![image](https://user-images.githubusercontent.com/7290097/147277506-e27254fd-47aa-4d8f-bf7e-c7f2ca1d6838.png) <br /> By default, the fonts are setup to decrease in size by `0.2em`; starting with Header 1 (H1) at `2em` and ending with Header 6 (H6) at `1em`.|
+
 # Light Theme / Dark Theme
-
-### Header Background Width Style
-
-|  Option | Screenshot | Description |
-|---------|------------|-------------|
-| **Full Width**  | ![Full Width](https://user-images.githubusercontent.com/7290097/147256457-2063a976-f039-46aa-9e2b-2b27ff0f77fd.png)  | Stretches the background/border to the full width of the page.  |
-| **Fit Content** | ![Fit Content](https://user-images.githubusercontent.com/7290097/147256150-71129fd2-0f12-4383-98cf-d3051ec4a0f7.png) | Adjusts the background/border to wrap around the text. |
-
-
-### Header Text Horizontal Alignment
-
-|  Option | Screenshot | 
-|---------|------------|
-| **Left**   | ![image](https://user-images.githubusercontent.com/7290097/147257228-4c9ab41b-b7f1-45e8-a2b8-dfcb82eaaaf9.png) | 
-| **Center** | ![image](https://user-images.githubusercontent.com/7290097/147257280-22cc94c7-3167-45b3-906c-8c56908c8a99.png) |
-| **Right**  | ![image](https://user-images.githubusercontent.com/7290097/147257340-dc25e653-5b90-4b42-84fb-6f8b99c54458.png) |
-
-
-### Header Background Horizontal Alignment
-
-|  Option | Screenshot | 
-|---------|------------|
-| **Left**   | ![image](https://user-images.githubusercontent.com/7290097/147257911-bc2f6ec1-bac2-40e5-b17b-e8afec2f4715.png) |
-| **Center** | ![image](https://user-images.githubusercontent.com/7290097/147257989-d17f975f-bd59-434d-a60a-ad2269513dde.png) |
-| **Right**  | ![image](https://user-images.githubusercontent.com/7290097/147258054-87496279-5287-4824-af7e-c000548005ce.png) |
-
-
-### Header Header Border Radius
-
-|  Option | Screenshot | 
-|---------|------------|
-| **Rounded** | ![image](https://user-images.githubusercontent.com/7290097/147261066-8448dfe5-4b27-4fe1-b346-d7cd6eff0702.png) |
-| **Squared** | ![image](https://user-images.githubusercontent.com/7290097/147261146-cfcc6666-92a0-43bd-a347-59f41f75b14d.png) |
-
 
 ## Header Style
 Each header has it's own set of style options listed bellow for independent customisation.
 
 ### Header Text
-|  Option | Notes | 
-|---------|-------|
-| **Text Color Preset** | 1. `Light` and `Dark` options help with contrasting the text against a coloured background. <br /> 2. `UI Accent Color` option will inherit the color used by the UI Accent Color and automatically change according to the selected option. This includes the custom colour selected there. <br /> 3. The 10 preset colors are a darker shade so if you select the same preset color for text, background and border it will look correct.  |
-| **Text Custom Color** | Make sure you selected `Custom` in the corresponding header's Text Color Preset option for this to work. This option allows you to pick your own custom color used for the text. |
-| **Text Opacity (%)** | This option controls the opacity of the text. It works on any option selected in the Text Color Preset. |
+#### Text Color Preset 
+| Notes |
+|:------|
+| 1. `Light` and `Dark` options help with contrasting the text against a coloured background. <br /> 2. `UI Accent Color` option will inherit the color used by the UI Accent Color and automatically change according to the selected option. This includes the custom colour selected there. <br /> 3. The 10 preset colors are a darker shade so if you select the same preset color for text, background and border it will look correct. |
+<br />
 
+#### Text Custom Color
+| Notes |
+|:------|
+| Make sure you selected `Custom` in the corresponding header's Text Color Preset option for this to work. This option allows you to pick your own custom color used for the text. |
+<br />
+
+#### Text Opacity (%)
+| Notes |
+|:------|
+| This option controls the opacity of the text. It works on any option selected in the Text Color Preset. |
+<br />
+
+#### Header Text Horizontal Alignment  
+|  Option | Screenshot | 
+|---------|------------|
+| **Left**   | ![image](https://user-images.githubusercontent.com/7290097/147257228-4c9ab41b-b7f1-45e8-a2b8-dfcb82eaaaf9.png) | 
+| **Center** | ![image](https://user-images.githubusercontent.com/7290097/147257280-22cc94c7-3167-45b3-906c-8c56908c8a99.png) |
+| **Right**  | ![image](https://user-images.githubusercontent.com/7290097/147257340-dc25e653-5b90-4b42-84fb-6f8b99c54458.png) |
+<br />
 
 ### Header Background
-|  Option | Notes | 
-|---------|-------|
-| **Background Style** | 1. `None` option disables the background and `Solid` enables a solid color background. <br /> 2. Make sure to set this setting to `None` along with the same setting for the Border to disable the padding around the text if you want to have just the text styled and have it align with other text on the page. |
-| **Background Color Preset** | `UI Accent Color` option will inherit the color used by the UI Accent Color and automatically change according to the selected option. This includes the custom colour selected there. |
-| **Background Custom Color** | Make sure you selected `Custom` in the corresponding header's Background Color Preset option for this to work. This option allows you to pick your own custom color used for the Background. |
-| **Background Opacity (%)** | This option controls the opacity of the Background. It works on any option selected in the Background Color Preset. |
 
+#### Background Style
+| Notes |
+|:------|
+| 1. `None` option disables the background and `Solid` enables a solid color background. <br /> 2. Make sure to set this setting to `None` along with the same setting for the Border to disable the padding around the text if you want to have just the text styled and have it align with other text on the page. |
+<br />
+
+#### Background Color Preset
+| Notes |
+|:------|
+| `UI Accent Color` option will inherit the color used by the UI Accent Color and automatically change according to the selected option. This includes the custom colour selected there. |
+<br />
+
+#### Background Custom Color
+| Notes |
+|:------|
+| Make sure you selected `Custom` in the corresponding header's Background Color Preset option for this to work. This option allows you to pick your own custom color used for the Background. |
+<br />
+
+#### Background Opacity (%)
+| Notes |
+|:------|
+| This option controls the opacity of the Background. It works on any option selected in the Background Color Preset. |
+<br />
+
+#### Header Background Width Style
+| Notes |
+|:------|
+| Adjusts the width of the background around the text. |
+
+|  Option | Screenshot |
+|---------|------------|
+| **Full Width**  | ![Full Width](https://user-images.githubusercontent.com/7290097/147256457-2063a976-f039-46aa-9e2b-2b27ff0f77fd.png) |
+| **Fit Content** | ![Fit Content](https://user-images.githubusercontent.com/7290097/147256150-71129fd2-0f12-4383-98cf-d3051ec4a0f7.png) | 
+<br />
+
+#### Header Background Horizontal Alignment
+|  Option | Screenshot | 
+|---------|------------|
+| **Left**   | ![image](https://user-images.githubusercontent.com/7290097/147257911-bc2f6ec1-bac2-40e5-b17b-e8afec2f4715.png) |
+| **Center** | ![image](https://user-images.githubusercontent.com/7290097/147257989-d17f975f-bd59-434d-a60a-ad2269513dde.png) |
+| **Right**  | ![image](https://user-images.githubusercontent.com/7290097/147258054-87496279-5287-4824-af7e-c000548005ce.png) |
+<br />
 
 ### Header Border
 
-|  Option | Notes |
-|---------|-------|
-| **Border Style** | Make sure to set this setting to `None` along with the same setting for the Background to disable the padding around the text if you want to have just the text styled and have it align with other text on the page. |
+#### Border Style
+| Notes |
+|:------|
+| Make sure to set this setting to `None` along with the same setting for the Background to disable the padding around the text if you want to have just the text styled and have it align with other text on the page. |
 
 |  **Option** | **Screenshot** |
 |-------------|----------------|
@@ -73,14 +96,33 @@ Each header has it's own set of style options listed bellow for independent cust
 | **Solid Underline** | ![Solid Underline](https://user-images.githubusercontent.com/7290097/147283051-3bd3dc4b-fb3b-4299-afe6-1fd7a5d5cc67.png) |
 | **Dotted Underline** | ![Dotted Underline](https://user-images.githubusercontent.com/7290097/147283081-72c17280-31d5-4a4c-a8c4-7cca381e5d1a.png) |
 | **Dashed Underline** | ![Dashed Underline](https://user-images.githubusercontent.com/7290097/147283133-591a0a29-8d30-4c56-976a-912e22ce5ac9.png) |
+<br />
 
+#### Border Color Preset
+| Notes |
+|:------|
+| `UI Accent Color` option will inherit the color used by the UI Accent Color and automatically change according to the selected option. This includes the custom colour selected there. |
+<br />
 
-|  Option | Notes | 
-|---------|-------|
-| **Border Color Preset** | `UI Accent Color` option will inherit the color used by the UI Accent Color and automatically change according to the selected option. This includes the custom colour selected there. |
-| **Border Custom Color** | Make sure you selected `Custom` in the corresponding header's Border Color Preset option for this to work. This option allows you to pick your own custom color used for the Border.  |
-| **Border Width (px)** | Adjusts the thickness of the border. |
+#### Border Custom Color
+| Notes |
+|:------|
+| Make sure you selected `Custom` in the corresponding header's Border Color Preset option for this to work. This option allows you to pick your own custom color used for the Border. |
+<br />
+
+#### Border Width (px)
+| Notes |
+|:------|
+| Adjusts the thickness of the border. |
 | **Border Opacity (%)** | This option controls the opacity of the Border. It works on any option selected in the Border Color Preset. |
+<br />
+
+#### Header Header Border Radius**
+|  Option | Screenshot | 
+|---------|------------|
+| **Rounded** | ![image](https://user-images.githubusercontent.com/7290097/147261066-8448dfe5-4b27-4fe1-b346-d7cd6eff0702.png) |
+| **Squared** | ![image](https://user-images.githubusercontent.com/7290097/147261146-cfcc6666-92a0-43bd-a347-59f41f75b14d.png) |
+<br />
 
 # Header Styling Examples
 
