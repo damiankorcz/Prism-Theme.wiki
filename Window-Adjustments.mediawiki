@@ -1,0 +1,24 @@
+== Window Gap (px) ==
+{|
+|'''Notes'''
+|-
+| The size of the space between the Workspace Containers.
+|}
+
+<br />
+
+== Border Radius (px) ==
+{|
+|'''Notes'''
+|-
+|The size of the border radius around larger elements of the UI.
+|}
+
+<br />
+
+== Border Radius Small (px) ==
+{|
+|'''Notes'''
+|-
+|The size of the border radius around smaller elements of the UI.
+|}
