@@ -9,9 +9,9 @@
 ! style="text-align:center;"|'''Center'''
 ! style="text-align:center;"|'''Right'''
 |-
-! style="text-align:center;"|[[|alt=Left]]
-! style="text-align:center;"|[[|alt=Center]]
-! style="text-align:center;"|[[|alt=Right]]
+! style="text-align:center;"|[[https://user-images.githubusercontent.com/7290097/147370441-75e5bd00-ea8c-486b-86d5-a4b724e1d2a0.png|alt=Left]]
+! style="text-align:center;"|[[https://user-images.githubusercontent.com/7290097/147370469-f27c4751-65ee-45ef-99e2-5edb6eac3aee.png|alt=Center]]
+! style="text-align:center;"|[[https://user-images.githubusercontent.com/7290097/147370481-868126f2-0a32-439d-a243-96d0da143455.png|alt=Right]]
 |}
 
 ----
@@ -26,8 +26,8 @@
 ! style="text-align:center;"|'''Top'''
 ! style="text-align:center;"|'''Bottom'''
 |-
-! style="text-align:center;"|[[|alt=Top]]
-! style="text-align:center;"|[[|alt=Bottom]]
+! style="text-align:center;"|[[https://user-images.githubusercontent.com/7290097/147370675-97394e8a-4fe9-4a09-b53a-dcf6a80a5606.png|alt=Top]]
+! style="text-align:center;"|[[https://user-images.githubusercontent.com/7290097/147370712-9cff2ac1-8b6e-45e6-8260-a6f024815780.png|alt=Bottom]]
 |}
 
 == Left/Right Sidebar Nav Header Alignment ==
@@ -40,9 +40,9 @@
 ! style="text-align:center;"|'''Center'''
 ! style="text-align:center;"|'''Right'''
 |-
-! style="text-align:center;"|[[|alt=Left]]
-! style="text-align:center;"|[[|alt=Center]]
-! style="text-align:center;"|[[|alt=Right]]
+! style="text-align:center;"|[[https://user-images.githubusercontent.com/7290097/147370779-9b5fbc07-68c2-41ca-9a8e-124e209c8688.png|alt=Left]]
+! style="text-align:center;"|[[https://user-images.githubusercontent.com/7290097/147370838-533a8d41-6b5b-42d6-b921-ad821752411e.png|alt=Center]]
+! style="text-align:center;"|[[https://user-images.githubusercontent.com/7290097/147370859-638ef507-f5ba-4917-aa88-2d036dc94f70.png|alt=Right]]
 |}
 
 ----
@@ -57,8 +57,8 @@
 ! style="text-align:center;"|'''Off'''
 ! style="text-align:center;"|'''On'''
 |-
-! style="text-align:center;"|[[|alt=Off]]
-! style="text-align:center;"|[[|alt=On]]
+! style="text-align:center;"|[[https://user-images.githubusercontent.com/7290097/147371024-33b1f7c4-97da-40e3-9874-02c852547239.png|alt=Off]]
+! style="text-align:center;"|[[https://user-images.githubusercontent.com/7290097/147371040-a0e10b9a-1b0b-4a6f-9b82-6c9c076b8495.png|alt=On]]
 |}
 
 <br />
@@ -72,8 +72,8 @@
 ! style="text-align:center;"|'''Off'''
 ! style="text-align:center;"|'''On'''
 |-
-! style="text-align:center;"|[[|alt=Off]]
-! style="text-align:center;"|[[|alt=On]]
+! style="text-align:center;"|[[https://user-images.githubusercontent.com/7290097/147371098-cf865f18-e4ee-4daf-bcb1-7f9de5272f56.png|alt=Off]]
+! style="text-align:center;"|[[https://user-images.githubusercontent.com/7290097/147371108-d96eb01e-aa4e-4b65-9e21-c2838d225e7b.png|alt=On]]
 |}
 
 <br />
