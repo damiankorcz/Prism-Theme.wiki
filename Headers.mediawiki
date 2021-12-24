@@ -9,6 +9,10 @@ By default, the fonts are setup to decrease in size by <code>0.2em</code>; start
 ! style="text-align:center;"|[[https://user-images.githubusercontent.com/7290097/147277506-e27254fd-47aa-4d8f-bf7e-c7f2ca1d6838.png|alt=Default Header Size]]
 |}
 
+----
+
+‎<br />
+
 = Light Theme / Dark Theme =
 
 == Header Style ==
@@ -24,12 +28,16 @@ Each header has it's own set of style options listed bellow for independent cust
 *The 10 preset colors are a darker shade so if you select the same preset color for text, background and border it will look correct.
 |}
 
+‎<br />
+
 ==== Text Custom Color ====
 {|
 |'''Notes'''
 |-
 |Make sure you selected <code>Custom</code> in the corresponding header's Text Color Preset option for this to work. This option allows you to pick your own custom color used for the text.
 |}
+
+‎<br />
 
 ==== Text Opacity (%) ==== 
 {|
@@ -38,7 +46,9 @@ Each header has it's own set of style options listed bellow for independent cust
 |This option controls the opacity of the text. It works on any option selected in the Text Color Preset.
 |}
 
-==== Header Text Horizontal Alignment ====
+‎<br />
+
+==== Text Horizontal Alignment ====
 {|
 |'''Option'''
 |'''Screenshot'''
@@ -53,6 +63,10 @@ Each header has it's own set of style options listed bellow for independent cust
 |[[https://user-images.githubusercontent.com/7290097/147257340-dc25e653-5b90-4b42-84fb-6f8b99c54458.png|alt=Right]]
 |}
 
+----
+
+‎<br />
+
 === Header Background ===
 
 ==== Background Style ====
@@ -63,12 +77,16 @@ Each header has it's own set of style options listed bellow for independent cust
 * Make sure to set this setting to <code>None</code> along with the same setting for the Border to disable the padding around the text if you want to have just the text styled and have it align with other text on the page.
 |}
 
+‎<br />
+
 ==== Background Color Preset ====
 {|
 |'''Notes'''
 |-
 |<code>UI Accent Color</code> option will inherit the color used by the UI Accent Color and automatically change according to the selected option. This includes the custom colour selected there.
 |}
+
+‎<br />
 
 ==== Background Custom Color ====
 {|
@@ -77,6 +95,8 @@ Each header has it's own set of style options listed bellow for independent cust
 |Make sure you selected `Custom` in the corresponding header's Background Color Preset option for this to work. This option allows you to pick your own custom color used for the Background.
 |}
 
+‎<br />
+
 ==== Background Opacity (%) ====
 {|
 |'''Notes'''
@@ -84,7 +104,9 @@ Each header has it's own set of style options listed bellow for independent cust
 |This option controls the opacity of the Background. It works on any option selected in the Background Color Preset.
 |}
 
-==== Header Background Width Style ====
+‎<br />
+
+==== Background Width Style ====
 {|
 |colspan="2"|'''Notes'''
 |-
@@ -100,7 +122,9 @@ Each header has it's own set of style options listed bellow for independent cust
 | [[https://user-images.githubusercontent.com/7290097/147256150-71129fd2-0f12-4383-98cf-d3051ec4a0f7.png|alt=Fit Content]]
 |}
 
-==== Header Background Horizontal Alignment ====
+‎<br />
+
+==== Background Horizontal Alignment ====
 {|
 |'''Option'''
 |'''Screenshot'''
@@ -114,6 +138,12 @@ Each header has it's own set of style options listed bellow for independent cust
 |'''Right'''
 |[[https://user-images.githubusercontent.com/7290097/147258054-87496279-5287-4824-af7e-c000548005ce.png|alt=Right]]
 |}
+
+----
+
+‎<br />
+
+=== Header Border ===
 
 ==== Border Style ====
 {|
@@ -146,12 +176,16 @@ Each header has it's own set of style options listed bellow for independent cust
 |[[https://user-images.githubusercontent.com/7290097/147283133-591a0a29-8d30-4c56-976a-912e22ce5ac9.png|alt=Dashed Underline]]
 |}
 
+‎<br />
+
 ==== Border Color Preset ====
 {|
 |'''Notes'''
 |-
 |<code>UI Accent Color</code> option will inherit the color used by the UI Accent Color and automatically change according to the selected option. This includes the custom colour selected there.
 |}
+
+‎<br />
 
 ==== Border Custom Color ====
 {|
@@ -160,12 +194,16 @@ Each header has it's own set of style options listed bellow for independent cust
 | Make sure you selected <code>Custom</code> in the corresponding header's Border Color Preset option for this to work. This option allows you to pick your own custom color used for the Border.
 |}
 
+‎<br />
+
 ==== Border Width (px) ====
 {|
 |'''Notes'''
 |-
 | Adjusts the thickness of the border.
 |}
+
+‎<br />
 
 ==== Border Opacity (%) ====
 {|
@@ -174,7 +212,9 @@ Each header has it's own set of style options listed bellow for independent cust
 | This option controls the opacity of the Border. It works on any option selected in the Border Color Preset.
 |}
 
-==== Header Border Radius ====
+‎<br />
+
+==== Border Radius ====
 {|
 |'''Option'''
 |'''Screenshot'''
@@ -185,6 +225,8 @@ Each header has it's own set of style options listed bellow for independent cust
 |'''Squared'''
 |[[https://user-images.githubusercontent.com/7290097/147261146-cfcc6666-92a0-43bd-a347-59f41f75b14d.png|alt=Squared]]
 |}
+
+‎<br />
 
 = Header Styling Examples =
 {|
