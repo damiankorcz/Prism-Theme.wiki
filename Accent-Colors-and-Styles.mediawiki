@@ -58,8 +58,8 @@
 |-
 |colspan="2"|Select a custom color with the Style Settings' Color Picker. Make sure to set the Accent Color Preset setting to the <code>Custom</code> option for this to apply.
 |-
-|'''Color Picker'''
-|'''Screenshot'''
+! style="text-align:center;"|'''Color Picker'''
+! style="text-align:center;"|'''Screenshot'''
 |-
 ! style="text-align:center;"|[[https://user-images.githubusercontent.com/7290097/147368788-9d0824b3-8af5-4f9a-a22a-07fd52291ce6.png|alt=Color Picker]]
 ! style="text-align:center;"|[[https://user-images.githubusercontent.com/7290097/147368856-f14f2ddc-7f20-476a-800a-a276d19a6d7c.png|alt=Custom Color Screenshot]]
