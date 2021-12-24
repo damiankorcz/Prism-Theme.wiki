@@ -1,0 +1,66 @@
+= Light/Dark Theme =
+== Accent Style ==
+{| class="wikitable"
+|colspan="5"|'''Notes'''
+|-
+|colspan="5"|Select from 5 different Accent Styles. This option applies to various elements through out the UI. 
+|-
+! style="text-align:center;"|'''Text Only'''
+! style="text-align:center;"|'''Border Only'''
+! style="text-align:center;"|'''Border & Text'''
+! style="text-align:center;"|'''Filled'''
+! style="text-align:center;"|'''Border & Filled'''
+|-
+! style="text-align:center;"|[[https://user-images.githubusercontent.com/7290097/147367970-e22790af-13ff-4478-bd56-7292decec37a.png|alt=Text Only]]
+! style="text-align:center;"|[[https://user-images.githubusercontent.com/7290097/147368005-da0fd305-ff91-4093-b89f-e7486bb54ff5.png|alt=Border Only]]
+! style="text-align:center;"|[[https://user-images.githubusercontent.com/7290097/147368017-0d7ec8f1-9323-4474-9852-29fb38a9709c.png|alt=Border & Text]]
+! style="text-align:center;"|[[https://user-images.githubusercontent.com/7290097/147368023-ca898610-6a0e-4b44-9df4-ce56149a0652.png|alt=Filled]]
+! style="text-align:center;"|[[https://user-images.githubusercontent.com/7290097/147368037-e824f1da-459d-4d31-b855-e89a20be82c3.png|alt=Border & Filled]]
+|}
+
+<br />
+
+== Accent Color Preset ==
+{| class="wikitable"
+|colspan="10"|'''Notes'''
+|-
+|colspan="10"|Select from 10 different Accent Color Presets. There is also a <code>Custom</code> option which lets you select your own accent color in the <code>Custom Accent Color</code> setting below. The preset colors are tested and tuned to work perfectly with the theme.
+|-
+! style="text-align:center;"|'''Red'''
+! style="text-align:center;"|'''Orange'''
+! style="text-align:center;"|'''Yellow'''
+! style="text-align:center;"|'''Green'''
+! style="text-align:center;"|'''Mint'''
+! style="text-align:center;"|'''Aqua'''
+! style="text-align:center;"|'''Blue'''
+! style="text-align:center;"|'''Purple'''
+! style="text-align:center;"|'''Pink'''
+! style="text-align:center;"|'''Grey'''
+|-
+! style="text-align:center;"|[[https://user-images.githubusercontent.com/7290097/147368467-bf51afae-759c-4490-933d-df31ef159f0d.png|alt=Red]]
+! style="text-align:center;"|[[https://user-images.githubusercontent.com/7290097/147368477-eb9745bf-ef83-4ad7-95a5-157dcbd8fcb5.png|alt=Orange]]
+! style="text-align:center;"|[[https://user-images.githubusercontent.com/7290097/147368503-8199fac9-021a-45ab-80e3-7f41824db00c.png|alt=Yellow]]
+! style="text-align:center;"|[[https://user-images.githubusercontent.com/7290097/147368528-292c2194-1ec1-4be9-b07c-8cb83d550508.png|alt=Green]]
+! style="text-align:center;"|[[https://user-images.githubusercontent.com/7290097/147368621-e2c0bee9-ca53-4969-83a5-36b714d7f0b1.png|alt=Mint]]
+! style="text-align:center;"|[[https://user-images.githubusercontent.com/7290097/147368660-d522c1b8-8d38-4ecf-a502-100cbd22ad64.png|alt=Aqua]]
+! style="text-align:center;"|[[https://user-images.githubusercontent.com/7290097/147368691-fc1db1b6-1a31-4691-b496-ad0d561dab00.png|alt=Blue]]
+! style="text-align:center;"|[[https://user-images.githubusercontent.com/7290097/147368716-2d9e5ed5-8467-432f-8dad-98bca3e2b3e5.png|alt=Purple]]
+! style="text-align:center;"|[[https://user-images.githubusercontent.com/7290097/147368733-59894886-a30c-4fd3-84d1-a05ccac2a559.png|alt=Pink]]
+! style="text-align:center;"|[[https://user-images.githubusercontent.com/7290097/147368752-6fa33c3c-ebb8-4b33-814b-7d104d4bf7f6.png|alt=Grey]]
+|}
+
+<br />
+
+== Custom Accent Color ==
+
+{| class="wikitable"
+|colspan="2"|'''Notes'''
+|-
+|colspan="2"|Select a custom color with the Style Settings' Color Picker. Make sure to set the Accent Color Preset setting to the <code>Custom</code> option for this to apply.
+|-
+|'''Color Picker'''
+|'''Screenshot'''
+|-
+! style="text-align:center;"|[[https://user-images.githubusercontent.com/7290097/147368788-9d0824b3-8af5-4f9a-a22a-07fd52291ce6.png|alt=Color Picker]]
+! style="text-align:center;"|[[https://user-images.githubusercontent.com/7290097/147368856-f14f2ddc-7f20-476a-800a-a276d19a6d7c.png|alt=Custom Color Screenshot]]
+|}
