@@ -1,0 +1,108 @@
+== Status Bar Position ==
+{|
+|colspan="2"|'''Description'''
+|-
+|colspan="2"|Change the Position of the Status Bar. When in the <code>Top</code> position, the Status Bar inherits theme specific customisation options from the Titlebar.
+|-
+! style="text-align:center;"|'''Top'''
+! style="text-align:center;"|[[https://user-images.githubusercontent.com/7290097/147376343-ab1efb3d-48c3-4625-96ae-07efc90009ab.png|alt=Top]]
+|-
+! style="text-align:center;"|'''Bottom'''
+! style="text-align:center;"|[[https://user-images.githubusercontent.com/7290097/147376329-3d88a228-72e9-4c74-9ced-f2a4ac45f6d1.png|alt=Bottom]]
+|}
+
+<br />
+
+== Status Bar Horizontal Alignment==
+{|
+|colspan="3"|'''Description'''
+|-
+|colspan="3"|Horizontal Alignment of the Tab Labels in the Left/Right Sidebar. (This setting also applies when the Status bar is in the <code>Top</code> position and aligns accordingly next to elements in the Titlebar)
+|-
+! style="text-align:center;"|'''Left'''
+! style="text-align:center;"|[[https://user-images.githubusercontent.com/7290097/147376484-fb020fec-11ce-4dda-88b7-a12025131c76.png|alt=Left]]
+|-
+! style="text-align:center;"|'''Center'''
+! style="text-align:center;"|[[https://user-images.githubusercontent.com/7290097/147376329-3d88a228-72e9-4c74-9ced-f2a4ac45f6d1.png|alt=Center]]
+|-
+! style="text-align:center;"|'''Right'''
+! style="text-align:center;"|[[https://user-images.githubusercontent.com/7290097/147376501-8cc364aa-13db-4fd1-b4b1-b13a177eefa8.png|alt=Right]]
+|}
+<br />
+
+== Status Bar Items Order ==
+{|
+|colspan="2"|'''Description'''
+|-
+|colspan="2"|Change the Items Order in the Status Bar.
+|-
+! style="text-align:center;"|'''Left to Right'''
+! style="text-align:center;"|[[https://user-images.githubusercontent.com/7290097/147376329-3d88a228-72e9-4c74-9ced-f2a4ac45f6d1.png|alt=Left]]
+|-
+! style="text-align:center;"|'''Right to Left'''
+! style="text-align:center;"|[[https://user-images.githubusercontent.com/7290097/147376570-c3ef5b97-fb2c-472b-908b-b64225e32404.png|alt=Center]]
+|}
+
+<br />
+
+== Light/Dark Theme Customisation ==
+=== Solid Status Bar Background ===
+{|
+|colspan="2"|'''Description'''
+|-
+|colspan="2"|Changes the Status Bar Background to a solid app wide bar container instead of separated containers.
+|-
+! style="text-align:center;"|'''Off'''
+! style="text-align:center;"|[[https://user-images.githubusercontent.com/7290097/147376329-3d88a228-72e9-4c74-9ced-f2a4ac45f6d1.png|alt=Off]]
+|-
+! style="text-align:center;"|'''On'''
+! style="text-align:center;"|[[https://user-images.githubusercontent.com/7290097/147376762-1b9953bc-f35d-4afd-8ad3-d426d9f5ea04.png|alt=On]]
+|}
+
+<br />
+
+=== Status Bar Preset ===
+{|
+|colspan="2"|'''Description'''
+|-
+|colspan="2"|Change between the default color of the Status Bar or set it to a custom color selected in the Status Bar Background Color. This option works on both the Solid and Default Status Bar Background.
+|-
+! style="text-align:center;"|'''Default'''
+! style="text-align:center;"|[[https://user-images.githubusercontent.com/7290097/147376762-1b9953bc-f35d-4afd-8ad3-d426d9f5ea04.png|alt=Default]]
+|-
+! style="text-align:center;"|'''Custom'''
+! style="text-align:center;"|[[https://user-images.githubusercontent.com/7290097/147376854-8b3d1c98-fb20-4a91-adac-12ea9480ca6c.png|alt=Custom]]
+|}
+
+<br />
+
+=== Status Bar Background Color ===
+{|
+|colspan="2"|'''Description'''
+|-
+|colspan="2"|Select a custom color with the Style Settings' Color Picker. Make sure to set the Status Bar Background Color setting to the <code>Custom</code> option for this to apply.
+|-
+! style="text-align:center;"|'''Color Picker'''
+! style="text-align:center;"|[[https://user-images.githubusercontent.com/7290097/147376875-037f9ed8-bcb5-4b58-9951-368fad71d901.png|alt=Color Picker]]
+|-
+! style="text-align:center;"|'''Screenshot'''
+! style="text-align:center;"|[[https://user-images.githubusercontent.com/7290097/147376854-8b3d1c98-fb20-4a91-adac-12ea9480ca6c.png|alt=Custom]]
+|}
+
+<br />
+
+=== Status Bar Text/Icons Color ===
+{|
+|colspan="2"|'''Description'''
+|-
+|colspan="2"|Choose the color used for the Light/Dark Theme Status Bar Text/Icons. This option works on both the Solid and Default Status Bar Background. (Background changed in Light to help showcase the Light text/icons)
+|-
+! style="text-align:center;"|'''Light'''
+! style="text-align:center;"|[[https://user-images.githubusercontent.com/7290097/147376921-b93cb3b6-5d0c-42b3-9645-a841260ee9ce.png|alt=Light]]
+|-
+! style="text-align:center;"|'''Dark'''
+! style="text-align:center;"|[[https://user-images.githubusercontent.com/7290097/147376762-1b9953bc-f35d-4afd-8ad3-d426d9f5ea04.png|alt=Dark]]
+|-
+! style="text-align:center;"|'''Accent'''
+! style="text-align:center;"|[[https://user-images.githubusercontent.com/7290097/147376908-a8eac72a-e8d9-4ad9-a943-579f4cfeb8f2.png|alt=Accent]]
+|}
