@@ -4,8 +4,7 @@
 By default, the fonts are setup to decrease in size by <code>0.2em</code>; starting with Header 1 (H1) at <code>2em</code> and ending with Header 6 (H6) at <code>1em</code>.
 
 {| class="wikitable"
-|Default Header Size
-|-
+|'''Default Header Size'''
 ! style="text-align:center;"|[[https://user-images.githubusercontent.com/7290097/147277506-e27254fd-47aa-4d8f-bf7e-c7f2ca1d6838.png|alt=Default Header Size]]
 |}
 
@@ -21,7 +20,7 @@ Each header has it's own set of style options listed bellow for independent cust
 === Header Text ===
 ==== Text Color Preset ====
 {| class="wikitable"
-|'''Notes'''
+|'''Description'''
 |-
 |*<code>Light</code> and <code>Dark</code> options help with contrasting the text against a coloured background.
 *<code>UI Accent Color</code> option will inherit the color used by the UI Accent Color and automatically change according to the selected option. This includes the custom colour selected there.
@@ -32,7 +31,7 @@ Each header has it's own set of style options listed bellow for independent cust
 
 ==== Text Custom Color ====
 {|
-|'''Notes'''
+|'''Description'''
 |-
 |Make sure you selected <code>Custom</code> in the corresponding header's Text Color Preset option for this to work. This option allows you to pick your own custom color used for the text.
 |}
@@ -41,7 +40,7 @@ Each header has it's own set of style options listed bellow for independent cust
 
 ==== Text Opacity (%) ==== 
 {|
-|'''Notes'''
+|'''Description'''
 |-
 |This option controls the opacity of the text. It works on any option selected in the Text Color Preset.
 |}
@@ -71,7 +70,7 @@ Each header has it's own set of style options listed bellow for independent cust
 
 ==== Background Style ====
 {|
-|'''Notes'''
+|'''Description'''
 |-
 |* <code>None</code> option disables the background and <code>Solid</code> enables a solid color background. 
 * Make sure to set this setting to <code>None</code> along with the same setting for the Border to disable the padding around the text if you want to have just the text styled and have it align with other text on the page.
@@ -81,7 +80,7 @@ Each header has it's own set of style options listed bellow for independent cust
 
 ==== Background Color Preset ====
 {|
-|'''Notes'''
+|'''Description'''
 |-
 |<code>UI Accent Color</code> option will inherit the color used by the UI Accent Color and automatically change according to the selected option. This includes the custom colour selected there.
 |}
@@ -90,7 +89,7 @@ Each header has it's own set of style options listed bellow for independent cust
 
 ==== Background Custom Color ====
 {|
-|'''Notes'''
+|'''Description'''
 |-
 |Make sure you selected `Custom` in the corresponding header's Background Color Preset option for this to work. This option allows you to pick your own custom color used for the Background.
 |}
@@ -99,7 +98,7 @@ Each header has it's own set of style options listed bellow for independent cust
 
 ==== Background Opacity (%) ====
 {|
-|'''Notes'''
+|'''Description'''
 |-
 |This option controls the opacity of the Background. It works on any option selected in the Background Color Preset.
 |}
@@ -108,7 +107,7 @@ Each header has it's own set of style options listed bellow for independent cust
 
 ==== Background Width Style ====
 {|
-|colspan="2"|'''Notes'''
+|colspan="2"|'''Description'''
 |-
 |colspan="2"|Adjusts the width of the background around the text.
 |-
@@ -147,7 +146,7 @@ Each header has it's own set of style options listed bellow for independent cust
 
 ==== Border Style ====
 {|
-|colspan="2"|'''Notes'''
+|colspan="2"|'''Description'''
 |-
 |colspan="2"|Make sure to set this setting to `None` along with the same setting for the Background to disable the padding around the text if you want to have just the text styled and have it align with other text on the page.
 |-
@@ -180,7 +179,7 @@ Each header has it's own set of style options listed bellow for independent cust
 
 ==== Border Color Preset ====
 {|
-|'''Notes'''
+|'''Description'''
 |-
 |<code>UI Accent Color</code> option will inherit the color used by the UI Accent Color and automatically change according to the selected option. This includes the custom colour selected there.
 |}
@@ -189,7 +188,7 @@ Each header has it's own set of style options listed bellow for independent cust
 
 ==== Border Custom Color ====
 {|
-|'''Notes'''
+|'''Description'''
 |-
 | Make sure you selected <code>Custom</code> in the corresponding header's Border Color Preset option for this to work. This option allows you to pick your own custom color used for the Border.
 |}
@@ -198,7 +197,7 @@ Each header has it's own set of style options listed bellow for independent cust
 
 ==== Border Width (px) ====
 {|
-|'''Notes'''
+|'''Description'''
 |-
 | Adjusts the thickness of the border.
 |}
@@ -207,7 +206,7 @@ Each header has it's own set of style options listed bellow for independent cust
 
 ==== Border Opacity (%) ====
 {|
-|'''Notes'''
+|'''Description'''
 |-
 | This option controls the opacity of the Border. It works on any option selected in the Border Color Preset.
 |}
