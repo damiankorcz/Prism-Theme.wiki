@@ -80,9 +80,9 @@
 
 == File Explorer Vertical Lines Width (px) ==
 {|
-|colspan="2"|'''Description'''
+|'''Description'''
 |-
-|colspan="2"|Adjusts the thickness of the Vertical lines.
+|Adjusts the thickness of the Vertical lines.
 |}
 
 <br />
