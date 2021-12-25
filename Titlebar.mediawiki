@@ -48,7 +48,7 @@
 {|
 |colspan="2"|'''Description'''
 |-
-|colspan="2"|Changes the Titlebar Background to a solid app wide bar instead of separated containers.
+|colspan="2"|Changes the Titlebar Background to a solid app wide bar container instead of separated containers.
 |-
 ! style="text-align:center;"|'''Off'''
 ! style="text-align:center;"|[[https://user-images.githubusercontent.com/7290097/147375537-7a3bd7ce-c0d8-43dd-bc8c-a92bfd6dd117.png|alt=Off]]
@@ -94,7 +94,7 @@
 {|
 |colspan="2"|'''Description'''
 |-
-|colspan="2"|Choose the color used for the Light/Dark Theme Titlebar Text/Icons. (Background changed in Light to help showcase the Light text/icons)
+|colspan="2"|Choose the color used for the Light/Dark Theme Titlebar Text/Icons. This option works on both the Solid and Default Titlebar Background. (Background changed in Light to help showcase the Light text/icons)
 |-
 ! style="text-align:center;"|'''Light'''
 ! style="text-align:center;"|[[https://user-images.githubusercontent.com/7290097/147375894-42395d1a-8b35-4c87-bae8-7e0b0716e4ee.png|alt=Light]]
