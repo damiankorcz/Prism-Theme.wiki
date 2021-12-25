@@ -1,0 +1,45 @@
+== Scrollbar Width ==
+{|
+|'''Description'''
+|-
+|Adjusts the thickness of the Scrollbar.
+|}
+
+<br />
+
+== Scrollbar Buttons ==
+{|
+|colspan="2"|'''Description'''
+|-
+|colspan="2"|Adds Scroll Buttons to the ends of the Scrollbar for more accurate scroll adjustments.
+|-
+! style="text-align:center;"|'''Off'''
+! style="text-align:center;"|'''On'''
+|-
+! style="text-align:center;"|[[https://user-images.githubusercontent.com/7290097/147388959-21f21a53-2225-4485-bdaa-0b6cd9b28dea.png|alt=Off]]
+! style="text-align:center;"|[[https://user-images.githubusercontent.com/7290097/147388965-e05d210c-fc1d-47ef-be40-42f0e68040b3.png|alt=On]]
+|}
+
+<br />
+
+== Scrollbar Enlarge Width on Hover ==
+{|
+|colspan="2"|'''Description'''
+|-
+|colspan="2"|Enlarges the Scrollbar when you Hover over scrollable content.
+|-
+! style="text-align:center;"|'''Off'''
+! style="text-align:center;"|[[https://user-images.githubusercontent.com/7290097/147389078-9523b756-a54d-44e5-a436-c2221da811ac.gif|alt=Off]]
+|-
+! style="text-align:center;"|'''On'''
+! style="text-align:center;"|[[https://user-images.githubusercontent.com/7290097/147389030-7be3fe43-6ca6-47ed-b24e-2b6845945d1a.gif|alt=On]]
+|}
+
+<br />
+
+== Scrollbar Width on Hover ==
+{|
+|'''Description'''
+|-
+|Adjusts the thickness of the Scrollbar when hovering over the content container.
+|}
