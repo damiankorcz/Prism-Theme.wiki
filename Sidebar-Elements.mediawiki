@@ -19,7 +19,7 @@
 = Nav Header =
 == Left/Right Sidebar Nav Header Position ==
 {|
-|colspan="2"|'''Notes'''
+|colspan="2"|'''Description'''
 |-
 |colspan="2"|Vertical position of the Nav Header in the Left/Right Sidebar Workspace Leaf.
 |-
@@ -32,7 +32,7 @@
 
 == Left/Right Sidebar Nav Header Alignment ==
 {|
-|colspan="3"|'''Notes'''
+|colspan="3"|'''Description'''
 |-
 |colspan="3"|Horizontal Alignment of the Nav Header in the Left/Right Sidebar Workspace Leaf.
 |-
@@ -50,7 +50,7 @@
 = File Explorer =
 == File Explorer Text Wrap ==
 {|
-|colspan="2"|'''Notes'''
+|colspan="2"|'''Description'''
 |-
 |colspan="2"|Toggles Text Wrapping on the file/folder names in the File Explorer to help fit the whole name when the name is longer than the visible area.
 |-
@@ -65,7 +65,7 @@
 
 == File Explorer Vertical Lines (Relationship Lines) ==
 {|
-|colspan="2"|'''Notes'''
+|colspan="2"|'''Description'''
 |-
 |colspan="2"|Toggles Vertical Lines(Relationship Lines) in the File Explorer to help visualise the folder and file depth.
 |-
@@ -80,7 +80,7 @@
 
 == File Explorer Vertical Lines Width (px) ==
 {|
-|colspan="2"|'''Notes'''
+|colspan="2"|'''Description'''
 |-
 |colspan="2"|Adjusts the thickness of the Vertical lines.
 |}
@@ -90,7 +90,7 @@
 == Custom Vault Banner ==
 === Enable Custom Vault Banner ===
 {|
-|colspan="2"|'''Notes'''
+|colspan="2"|'''Description'''
 |-
 |colspan="2"|Enables the Custom Vault Banner in the File Explorer.
 |-
@@ -105,7 +105,7 @@
 
 === Custom Vault Banner Alignment ===
 {|
-|colspan="3"|'''Notes'''
+|colspan="3"|'''Description'''
 |-
 |colspan="3"|Horizontally aligns the Custom Vault Banner content.
 |-
@@ -122,7 +122,7 @@
 
 === Custom Vault Banner Order ===
 {|
-|colspan="2"|'''Notes'''
+|colspan="2"|'''Description'''
 |-
 |colspan="2"|Selects the order in which the content appears in the Custom Vault Banner.
 |-
@@ -137,7 +137,7 @@
 
 === Custom Vault Banner Sticky ===
 {|
-|colspan="2"|'''Notes'''
+|colspan="2"|'''Description'''
 |-
 |colspan="2"|Make the Custom Vault Banner stick to the top of the File Explorer.
 |-
@@ -152,7 +152,7 @@
 
 === Vault Banner Icon (URL) ===
 {|
-|colspan="3"|'''Notes'''
+|colspan="3"|'''Description'''
 |-
 |colspan="3"|Customise the Vault banner Icon. Insert a URL to an image in between the brackets of <code>url()</code>. I recommend sourcing icons from [https://icons8.com/ Icons8] and specifically the [https://icons8.com/icons/dusk Cute Color] set which works well with the theme. Find the icon you like click on <code>Embed HTML</code> and copy the URL given there. Make sure you '''ONLY''' paste the URL since clicking on the text box copies the entire text.
 |-
@@ -172,7 +172,7 @@
 = Outline =
 == Outline Text Wrap ==
 {|
-|colspan="2"|'''Notes'''
+|colspan="2"|'''Description'''
 |-
 |colspan="2"|Toggles Text Wrapping on the Headers in the Outline to help fit the whole name when the name is longer than the visible area.
 |-
@@ -187,7 +187,7 @@
 
 == Outline Vertical Lines (Relationship Lines) ==
 {|
-|colspan="2"|'''Notes'''
+|colspan="2"|'''Description'''
 |-
 |colspan="2"|Toggles Vertical Lines (Relationship Lines) in the Outline to help visualise the Header depth.
 |-
@@ -202,7 +202,7 @@
 
 == Outline Vertical Width (px) ==
 {|
-|colspan="2"|'''Notes'''
+|colspan="2"|'''Description'''
 |-
 |colspan="2"|Adjusts the thickness of the Vertical lines.
 |}
