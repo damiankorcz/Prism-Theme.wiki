@@ -1,7 +1,7 @@
 = Tab Label =
 == Left/Right Sidebar Tab Label Alignment ==
 {|
-|colspan="3"|'''Notes'''
+|colspan="3"|'''Description'''
 |-
 |colspan="3"|Horizontal Alignment of the Tab Labels in the Left/Right Sidebar.
 |-
