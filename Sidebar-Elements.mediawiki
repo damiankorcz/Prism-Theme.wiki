@@ -3,7 +3,7 @@
 {|
 |colspan="3"|'''Notes'''
 |-
-|colspan="3"|
+|colspan="3"|Horizontal Alignment of the Tab Labels in the Left/Right Sidebar.
 |-
 ! style="text-align:center;"|'''Left'''
 ! style="text-align:center;"|'''Center'''
@@ -21,7 +21,7 @@
 {|
 |colspan="2"|'''Notes'''
 |-
-|colspan="2"|
+|colspan="2"|Vertical position of the Nav Header in the Left/Right Sidebar Workspace Leaf.
 |-
 ! style="text-align:center;"|'''Top'''
 ! style="text-align:center;"|'''Bottom'''
@@ -34,7 +34,7 @@
 {|
 |colspan="3"|'''Notes'''
 |-
-|colspan="3"|
+|colspan="3"|Horizontal Alignment of the Nav Header in the Left/Right Sidebar Workspace Leaf.
 |-
 ! style="text-align:center;"|'''Left'''
 ! style="text-align:center;"|'''Center'''
@@ -52,7 +52,7 @@
 {|
 |colspan="2"|'''Notes'''
 |-
-|colspan="2"|
+|colspan="2"|Toggles Text Wrapping on the file/folder names in the File Explorer to help fit the whole name when the name is longer than the visible area.
 |-
 ! style="text-align:center;"|'''Off'''
 ! style="text-align:center;"|'''On'''
@@ -67,7 +67,7 @@
 {|
 |colspan="2"|'''Notes'''
 |-
-|colspan="2"|
+|colspan="2"|Toggles Vertical Lines(Relationship Lines) in the File Explorer to help visualise the folder and file depth.
 |-
 ! style="text-align:center;"|'''Off'''
 ! style="text-align:center;"|'''On'''
@@ -82,7 +82,7 @@
 {|
 |colspan="2"|'''Notes'''
 |-
-|colspan="2"|
+|colspan="2"|Adjusts the thickness of the Vertical lines.
 |}
 
 <br />
@@ -92,13 +92,13 @@
 {|
 |colspan="2"|'''Notes'''
 |-
-|colspan="2"|
+|colspan="2"|Enables the Custom Vault Banner in the File Explorer.
 |-
 ! style="text-align:center;"|'''Off'''
 ! style="text-align:center;"|'''On'''
 |-
-! style="text-align:center;"|[[|alt=Off]]
-! style="text-align:center;"|[[|alt=On]]
+! style="text-align:center;"|[[https://user-images.githubusercontent.com/7290097/147372321-590899c1-9441-4920-ae92-342a4432a461.png|alt=Off]]
+! style="text-align:center;"|[[https://user-images.githubusercontent.com/7290097/147372344-e4c72a0e-aebb-4959-ab70-b490a1c94ec9.png|alt=On]]
 |}
 
 <br />
@@ -107,7 +107,15 @@
 {|
 |colspan="3"|'''Notes'''
 |-
-|colspan="3"|
+|colspan="3"|Horizontally aligns the Custom Vault Banner content.
+|-
+! style="text-align:center;"|'''Left'''
+! style="text-align:center;"|'''Center'''
+! style="text-align:center;"|'''Right'''
+|-
+! style="text-align:center;"|[[https://user-images.githubusercontent.com/7290097/147372394-0d3dc218-0e0c-4752-a0b2-71074d6d84c2.png|alt=Left]]
+! style="text-align:center;"|[[https://user-images.githubusercontent.com/7290097/147372387-51f266a9-5da1-43eb-b590-1d498989ce2f.png|alt=Center]]
+! style="text-align:center;"|[[https://user-images.githubusercontent.com/7290097/147372397-45b540df-4082-4ea9-9316-d1d82a73cd1d.png|alt=Right]]
 |}
 
 <br />
@@ -116,7 +124,13 @@
 {|
 |colspan="2"|'''Notes'''
 |-
-|colspan="2"|
+|colspan="2"|Selects the order in which the content appears in the Custom Vault Banner.
+|-
+! style="text-align:center;"|'''Left to Right'''
+! style="text-align:center;"|'''Right to Left'''
+|-
+! style="text-align:center;"|[[https://user-images.githubusercontent.com/7290097/147372468-a3b25917-4cca-45b0-8132-1fe3a7da8a79.png|alt=Left to Right]]
+! style="text-align:center;"|[[https://user-images.githubusercontent.com/7290097/147372477-24f9e998-b8e6-4ee4-9ebc-dfe8a5e4b0fc.png|alt=Right to Left]]
 |}
 
 <br />
@@ -125,18 +139,31 @@
 {|
 |colspan="2"|'''Notes'''
 |-
-|colspan="2"|
+|colspan="2"|Make the Custom Vault Banner stick to the top of the File Explorer.
+|-
+! style="text-align:center;"|'''Off'''
+! style="text-align:center;"|'''On'''
+|-
+! style="text-align:center;"|[[https://user-images.githubusercontent.com/7290097/147372595-e7b02048-cf16-4010-a03f-ff78046a9d32.gif|alt=Off]]
+! style="text-align:center;"|[[https://user-images.githubusercontent.com/7290097/147372561-81ee3575-12e7-4698-bfcc-8a4e7eea9f33.gif|alt=On]]
 |}
 
 <br />
 
 === Vault Banner Icon (URL) ===
 {|
-|colspan="2"|'''Notes'''
+|colspan="3"|'''Notes'''
 |-
-|colspan="2"|
+|colspan="3"|Customise the Vault banner Icon. Insert a URL to an image in between the brackets of <code>url()</code>. I recommend sourcing icons from [https://icons8.com/ Icons8] and specifically the [https://icons8.com/icons/dusk Cute Color] set which works well with the theme. Find the icon you like click on <code>Embed HTML</code> and copy the URL given there. Make sure you '''ONLY''' paste the URL since clicking on the text box copies the entire text.
+|-
+! style="text-align:center;"|'''[https://icons8.com/icon/104287/knowledge-sharing Example 1]'''
+! style="text-align:center;"|'''[https://icons8.com/icon/43130/book-shelf Example 2]'''
+! style="text-align:center;"|'''[https://icons8.com/icon/66311/old-shop Example 3]'''
+|-
+! style="text-align:center;"|[[https://user-images.githubusercontent.com/7290097/147372675-60deadde-727f-40ed-8fce-98835965b2ad.png|alt=Example 1]]
+! style="text-align:center;"|[[https://user-images.githubusercontent.com/7290097/147375182-20874631-894b-4357-a042-a04a51f1cd32.png|alt=Example 2]]
+! style="text-align:center;"|[[https://user-images.githubusercontent.com/7290097/147375202-98b7116d-4070-4021-9a4b-f780635bd011.png|alt=Example 3]]
 |}
-
 <br />
 
 
@@ -147,13 +174,13 @@
 {|
 |colspan="2"|'''Notes'''
 |-
-|colspan="2"|
+|colspan="2"|Toggles Text Wrapping on the Headers in the Outline to help fit the whole name when the name is longer than the visible area.
 |-
 ! style="text-align:center;"|'''Off'''
 ! style="text-align:center;"|'''On'''
 |-
-! style="text-align:center;"|[[|alt=Off]]
-! style="text-align:center;"|[[|alt=On]]
+! style="text-align:center;"|[[https://user-images.githubusercontent.com/7290097/147373598-d71f8e4b-b5ae-488d-afe2-06c0860fc640.png|alt=Off]]
+! style="text-align:center;"|[[https://user-images.githubusercontent.com/7290097/147373607-bee2f04e-34a2-43d3-8597-93043d3c4901.png|alt=On]]
 |}
 
 <br />
@@ -162,22 +189,22 @@
 {|
 |colspan="2"|'''Notes'''
 |-
-|colspan="2"|
+|colspan="2"|Toggles Vertical Lines (Relationship Lines) in the Outline to help visualise the Header depth.
 |-
 ! style="text-align:center;"|'''Off'''
 ! style="text-align:center;"|'''On'''
 |-
-! style="text-align:center;"|[[|alt=Off]]
-! style="text-align:center;"|[[|alt=On]]
+! style="text-align:center;"|[[https://user-images.githubusercontent.com/7290097/147373639-4fe2c792-854a-4ac6-91ad-1ffd44295933.png|alt=Off]]
+! style="text-align:center;"|[[https://user-images.githubusercontent.com/7290097/147373630-49e67972-9311-4fe4-98ba-e639bde0e7fd.png|alt=On]]
 |}
 
 <br />
 
-== Outline Vertical Lines (Relationship Lines) ==
+== Outline Vertical Width (px) ==
 {|
 |colspan="2"|'''Notes'''
 |-
-|colspan="2"|
+|colspan="2"|Adjusts the thickness of the Vertical lines.
 |}
 
 
