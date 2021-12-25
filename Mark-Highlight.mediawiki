@@ -1,5 +1,5 @@
 {|
-|colspan="5"|'''Notes'''
+|colspan="5"|'''Description'''
 |-
 |colspan="5"|Adjusts the style used by the <code><mark></code> tag highlight system. Colors available (can be written in all lower case or Sentence case):<br /> 
 <code>Red</code>, <code>Orange</code>, <code>Yellow</code>, <code>Green</code>, <code>Mint</code>, <code>Aqua</code>, <code>Blue</code>, <code>Purple</code>, <code>Pink</code> and <code>Grey</code>.<br /><br />  e.g. <code><mark class="red">Your text</mark></code>.
