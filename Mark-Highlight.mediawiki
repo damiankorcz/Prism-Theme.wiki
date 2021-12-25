@@ -1,0 +1,18 @@
+{|
+|colspan="5"|'''Notes'''
+|-
+|colspan="5"|Adjusts the style used by the <code><mark></code> tag highlight system. Colors available (can be written in all lower case or Sentence case):<br /> 
+<code>Red</code>, <code>Orange</code>, <code>Yellow</code>, <code>Green</code>, <code>Mint</code>, <code>Aqua</code>, <code>Blue</code>, <code>Purple</code>, <code>Pink</code> and <code>Grey</code>.<br /><br />  e.g. <code><mark class="red">Your text</mark></code>.
+|-
+! style="text-align:center;"|'''Text Only'''
+! style="text-align:center;"|'''Border Only'''
+! style="text-align:center;"|'''Border & Text'''
+! style="text-align:center;"|'''Filled'''
+! style="text-align:center;"|'''Border & Filled'''
+|-
+! style="text-align:center;"|[[https://user-images.githubusercontent.com/7290097/147289102-93fe6acb-9893-4b0f-9aaf-789f23be1d3e.png|alt=Text Only]]
+! style="text-align:center;"|[[https://user-images.githubusercontent.com/7290097/147289064-8d5e358a-4e62-45b2-b522-daeed98aed94.png|alt=Border Only]]
+! style="text-align:center;"|[[https://user-images.githubusercontent.com/7290097/147289021-ad8772cd-7462-46ef-9f2c-498133f19a76.png|alt=Border & Text]]
+! style="text-align:center;"|[[https://user-images.githubusercontent.com/7290097/147288988-974dd04d-caed-435f-9ed3-db25a2bad769.png|alt=Filled]]
+! style="text-align:center;"|[[https://user-images.githubusercontent.com/7290097/147288973-779d684e-f0e2-4d6b-bf01-f77eb8bd5dfd.png|alt=Border & Filled]]
+|}
