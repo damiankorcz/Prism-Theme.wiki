@@ -41,5 +41,5 @@
 {|
 |'''Description'''
 |-
-|Adjusts the thickness of the Scrollbar when hovering over the content container.
+|Adjusts the thickness of the Scrollbar when hovering over the scrollable content container.
 |}
