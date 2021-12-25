@@ -1,10 +1,12 @@
 = Header Font Size =
 == Header Font Size (em) ==
-
-By default, the fonts are setup to decrease in size by <code>0.2em</code>; starting with Header 1 (H1) at <code>2em</code> and ending with Header 6 (H6) at <code>1em</code>.
-
-{| class="wikitable"
-|'''Default Header Size'''
+{|
+|'''Description'''
+|-
+|By default, the fonts are setup to decrease in size by <code>0.2em</code>; starting with Header 1 (H1) at <code>2em</code> and ending with Header 6 (H6) at <code>1em</code>.
+|-
+! style="text-align:center;"|'''Default Header Size'''
+|-
 ! style="text-align:center;"|[[https://user-images.githubusercontent.com/7290097/147277506-e27254fd-47aa-4d8f-bf7e-c7f2ca1d6838.png|alt=Default Header Size]]
 |}
 
@@ -15,16 +17,18 @@ By default, the fonts are setup to decrease in size by <code>0.2em</code>; start
 = Light Theme / Dark Theme =
 
 == Header Style ==
-Each header has it's own set of style options listed bellow for independent customisation.
+{|
+|'''Note'''
+|-
+|Each header has it's own set of style options listed below for independent per-theme (Light/Dark) customisation.
+|}
 
 === Header Text ===
 ==== Text Color Preset ====
-{| class="wikitable"
+{|
 |'''Description'''
 |-
-|*<code>Light</code> and <code>Dark</code> options help with contrasting the text against a coloured background.
-*<code>UI Accent Color</code> option will inherit the color used by the UI Accent Color and automatically change according to the selected option. This includes the custom colour selected there.
-*The 10 preset colors are a darker shade so if you select the same preset color for text, background and border it will look correct.
+|<code>Light</code> and <code>Dark</code> options help with contrasting the text against a coloured background. <code>UI Accent Color</code> option will inherit the color used by the UI Accent Color and automatically change according to the selected option. This includes the custom colour selected there. The 10 preset colors are a darker shade so if you select the same preset color for text, background and border it will look correct.
 |}
 
 ‎<br />
@@ -49,6 +53,10 @@ Each header has it's own set of style options listed bellow for independent cust
 
 ==== Text Horizontal Alignment ====
 {|
+|colspan="2"|'''Description'''
+|-
+|colspan="2"|Changes where the text is aligned within the background/border. Use this to change the text position when Background Width Style is set to <code>Full Width</code>. Also applies to when the Background Width Style is set to <code>Fit Content</code> when the text spans more than one line.
+|-
 |'''Option'''
 |'''Screenshot'''
 |-
@@ -72,8 +80,7 @@ Each header has it's own set of style options listed bellow for independent cust
 {|
 |'''Description'''
 |-
-|* <code>None</code> option disables the background and <code>Solid</code> enables a solid color background. 
-* Make sure to set this setting to <code>None</code> along with the same setting for the Border to disable the padding around the text if you want to have just the text styled and have it align with other text on the page.
+|<code>None</code> option disables the background and <code>Solid</code> enables a solid color background. Make sure to set this setting to <code>None</code> along with the same setting for the Border to disable the padding around the text if you want to have just the text styled and have it align with other text on the page.
 |}
 
 ‎<br />
