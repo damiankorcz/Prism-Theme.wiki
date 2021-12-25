@@ -1,0 +1,39 @@
+{|
+|'''Description'''
+|-
+|Define the fonts used around Obsidian. The fonts embedded inside the theme's CSS are `Source Sans Pro` and `IBM Plex Mono`. The formatting of the font names follows the [CSS font-family property](https://www.w3schools.com/cssref/pr_font_font-family.asp).
+|}
+
+== Font Family (UI) ==
+{|
+|'''Description'''
+|-
+|Font used in the UI.
+|}
+
+<br />
+
+== Font Family (Edit Modes) ==
+{|
+|'''Description'''
+|-
+|Font used in the Edit/Source pane view mode.
+|}
+
+<br />
+
+== Font Family (Preview Modes) ==
+{|
+|'''Description'''
+|-
+|Font Used in the Preview/Reading pane view mode.
+|}
+
+<br />
+
+== Font Family (Code) ==
+{|
+|'''Description'''
+|-
+|Font Used in Code elements.
+|}
