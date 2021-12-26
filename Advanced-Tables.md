@@ -1,1 +1,0 @@
-Tgrosinger's Advanced Tables Plugin available at: https://github.com/tgrosinger/advanced-tables-obsidian
