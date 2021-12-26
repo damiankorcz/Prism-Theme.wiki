@@ -1,7 +1,7 @@
 = Light/Dark Theme =
 == Accent Style ==
-{| class="wikitable"
-|colspan="5"|'''Notes'''
+{|
+|colspan="5"|'''Description'''
 |-
 |colspan="5"|Select from 5 different Accent Styles. This option applies to various elements through out the UI. 
 |-
@@ -21,8 +21,8 @@
 <br />
 
 == Accent Color Preset ==
-{| class="wikitable"
-|colspan="2"|'''Notes'''
+{|
+|colspan="2"|'''Description'''
 |-
 |colspan="2"|Select from 10 different Accent Color Presets. There is also a <code>Custom</code> option which lets you select your own accent color in the <code>Custom Accent Color</code> setting below. The preset colors are tested and tuned to work perfectly with the theme.
 |-
@@ -62,7 +62,7 @@
 
 == Custom Accent Color ==
 
-{| class="wikitable"
+{|
 |colspan="2"|'''Notes'''
 |-
 |colspan="2"|Select a custom color with the Style Settings' Color Picker. Make sure to set the Accent Color Preset setting to the <code>Custom</code> option for this to apply.
