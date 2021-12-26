@@ -86,7 +86,7 @@
 ! style="text-align:center;"|[[https://user-images.githubusercontent.com/7290097/147376875-037f9ed8-bcb5-4b58-9951-368fad71d901.png|alt=Color Picker]]
 |-
 ! style="text-align:center;"|'''Screenshot'''
-! style="text-align:center;"|[[https://user-images.githubusercontent.com/7290097/147376854-8b3d1c98-fb20-4a91-adac-12ea9480ca6c.png|alt=Custom]]
+! style="text-align:center;"|[[https://user-images.githubusercontent.com/7290097/147376854-8b3d1c98-fb20-4a91-adac-12ea9480ca6c.png|alt=Screenshot]]
 |}
 
 <br />
