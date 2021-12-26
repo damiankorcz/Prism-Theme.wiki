@@ -9,7 +9,7 @@
 {|
 |colspan="3"|'''Description'''
 |-
-|colspan="3"|Select from 5 different Accent Styles. This option applies to various elements through out the UI. 
+|colspan="3"|Change the horizontal alignment of the Advanced Tables buttons container. 
 |-
 ! style="text-align:center;"|'''Left'''
 ! style="text-align:center;"|'''Center'''
