@@ -72,7 +72,7 @@
 {|
 |'''Description'''
 |-
-|The property uses the options from the CSS property of the same name, [https://www.w3schools.com/cssref/pr_background-attachment.asp Background Attachment].
+|Define whether the Light/Dark Theme Background Image's position is fixed within the viewport or scrolls with its containing block. The property uses the options from the CSS property of the same name, [https://www.w3schools.com/cssref/pr_background-attachment.asp Background Attachment].
 |-
 ! style="text-align:center;"|'''Demonstration'''
 |-
@@ -85,11 +85,11 @@
 {|
 |'''Description'''
 |-
-|The property uses the options from the CSS property of the same name, [https://www.w3schools.com/cssref/pr_background-position.asp Background Position].
+|Define the initial position for the Light/Dark Theme Background Image. The property uses the options from the CSS property of the same name, [https://www.w3schools.com/cssref/pr_background-position.asp Background Position].
 |-
 ! style="text-align:center;"|'''Demonstration'''
 |-
-! style="text-align:center;"|[[|alt=]]
+! style="text-align:center;"|[[https://user-images.githubusercontent.com/7290097/147420245-6df26c49-a470-4ab7-8dcd-5984a8a59323.gif|alt=]]
 |}
 
 <br />
@@ -98,9 +98,9 @@
 {|
 |'''Description'''
 |-
-|Define the size of the Light/Dark Theme Background Image. The image can be left to its natural size, stretched or constrained to fit the available space. The property uses the options from the CSS property of the same name, [https://www.w3schools.com/cssref/css3_pr_background-size.asp Background Size].
+|Define the size of the Light/Dark Theme Background Image. The image can be left to its natural size, stretched or constrained to fit the available space. Can be utilised to set the size of a tillable Background Image. The property uses the options from the CSS property of the same name, [https://www.w3schools.com/cssref/css3_pr_background-size.asp Background Size].
 |-
 ! style="text-align:center;"|'''Demonstration'''
 |-
-! style="text-align:center;"|[[|alt=]]
+! style="text-align:center;"|[[https://user-images.githubusercontent.com/7290097/147419814-2ce206f6-1dcb-40e6-8e4f-f9d0ec2425b9.gif|alt=Background Size]]
 |}
