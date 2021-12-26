@@ -11,6 +11,7 @@
 ! style="text-align:center;"|'''Image'''
 ! style="text-align:center;"|[[https://user-images.githubusercontent.com/7290097/147414226-1cff1654-2072-4220-8948-afa928079c43.png|alt=Image]]
 |}
+
 <br />
 
 === Background Solid Color ===
@@ -25,6 +26,7 @@
 ! style="text-align:center;"|'''Screenshot'''
 ! style="text-align:center;"|[[https://user-images.githubusercontent.com/7290097/147414806-e234a802-e4b1-402f-9dc1-bc3464bfe9c1.png|alt=Screenshot]]
 |}
+
 <br />
 
 === Background Image ===
@@ -35,8 +37,9 @@
 |-
 ! style="text-align:center;"|'''Demonstration'''
 |-
-|[[https://user-images.githubusercontent.com/7290097/147415178-a3c6cb34-a73b-4014-addb-119b2607ad4c.png|alt=Background Image]]
+! style="text-align:center;"|[[https://user-images.githubusercontent.com/7290097/147415178-a3c6cb34-a73b-4014-addb-119b2607ad4c.png|alt=Background Image]]
 |}
+
 <br />
 
 === Background Blur (px) ===
@@ -47,8 +50,9 @@
 |-
 ! style="text-align:center;"|'''Demonstration'''
 |-
-|[[https://user-images.githubusercontent.com/7290097/147414299-350d566d-c156-46de-9189-63286cd5a6eb.gif|alt=Background Blur Demonstration]]
+! style="text-align:center;"|[[https://user-images.githubusercontent.com/7290097/147414299-350d566d-c156-46de-9189-63286cd5a6eb.gif|alt=Background Blur Demonstration]]
 |}
+
 <br />
 
 === Background Repeat ===
@@ -59,18 +63,44 @@
 |-
 ! style="text-align:center;"|'''Demonstration'''
 |-
-|[[https://user-images.githubusercontent.com/7290097/147415368-a0e6b593-3828-4d77-ab93-a75368600180.png|alt=Background Blur Demonstration]]
+! style="text-align:center;"|[[https://user-images.githubusercontent.com/7290097/147415368-a0e6b593-3828-4d77-ab93-a75368600180.png|alt=Background Blur Demonstration]]
 |}
 
 <br />
 
 === Background Attachment ===
+{|
+|'''Description'''
+|-
+|The property uses the options from the CSS property of the same name, [https://www.w3schools.com/cssref/pr_background-attachment.asp Background Attachment].
+|-
+! style="text-align:center;"|'''Demonstration'''
+|-
+! style="text-align:center;"|[[|alt=]]
+|}
 
 <br />
 
 === Background Position ===
+{|
+|'''Description'''
+|-
+|The property uses the options from the CSS property of the same name, [https://www.w3schools.com/cssref/pr_background-position.asp Background Position].
+|-
+! style="text-align:center;"|'''Demonstration'''
+|-
+! style="text-align:center;"|[[|alt=]]
+|}
 
 <br />
 
 === Background Size ===
-
+{|
+|'''Description'''
+|-
+|Define the size of the Light/Dark Theme Background Image. The image can be left to its natural size, stretched or constrained to fit the available space. The property uses the options from the CSS property of the same name, [https://www.w3schools.com/cssref/css3_pr_background-size.asp Background Size].
+|-
+! style="text-align:center;"|'''Demonstration'''
+|-
+! style="text-align:center;"|[[|alt=]]
+|}
