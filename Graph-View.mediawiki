@@ -1,0 +1,30 @@
+= Light/Dark Theme =
+
+== Graph Note Color ==
+
+<br />
+
+== Graph Note Focused Color ==
+
+<br />
+
+== Graph Tag Color ==
+
+<br />
+
+== Graph Attachment Color ==
+
+<br />
+
+== Graph Unresolved Color ==
+
+<br />
+
+== Graph Highlight Color ==
+
+<br />
+
+== Graph Highlight Line Color ==
+
+<br />
+
