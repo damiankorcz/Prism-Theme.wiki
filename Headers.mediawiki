@@ -26,9 +26,51 @@
 === Header Text ===
 ==== Text Color Preset ====
 {|
-|'''Description'''
+|colspan="2"|'''Description'''
 |-
-|<code>Light</code> and <code>Dark</code> options help with contrasting the text against a coloured background. <code>UI Accent Color</code> option will inherit the color used by the UI Accent Color and automatically change according to the selected option. This includes the custom colour selected there. The 10 preset colors are a darker shade so if you select the same preset color for text, background and border it will look correct.
+|colspan="2"|<code>Light</code> and <code>Dark</code> options help with contrasting the text against a coloured background. <code>UI Accent Color</code> option will inherit the color used by the UI Accent Color and automatically change according to the selected option. This includes the custom colour selected there. The 10 preset colors are a darker shade so if you select the same preset color for text, background and border it will look correct.
+|-
+! style="text-align:center;"|'''Light'''
+! style="text-align:center;"|[[https://user-images.githubusercontent.com/7290097/147687668-01468c65-f756-46ce-9103-d6fe12d34ba0.png|alt=Light]]
+|-
+! style="text-align:center;"|'''Dark'''
+! style="text-align:center;"|[[https://user-images.githubusercontent.com/7290097/147687720-352e2d14-80e4-432e-8f45-406833774d46.png|alt=Dark]]
+|-
+! style="text-align:center;"|'''Custom'''
+! style="text-align:center;"|[[https://user-images.githubusercontent.com/7290097/147688931-247e0fc0-eaa4-407a-bc53-4cbbbcfd1b4c.png|alt=]]
+|-
+! style="text-align:center;"|'''UI Accent Color'''
+! style="text-align:center;"|[[https://user-images.githubusercontent.com/7290097/147689050-92c531bc-0228-4ea0-9cba-888c6fceafa4.png|alt=UI Accent Color]]
+|-
+! style="text-align:center;"|'''Red'''
+! style="text-align:center;"|[[https://user-images.githubusercontent.com/7290097/147689078-b8b60f11-136c-476c-b4a5-58ef27c94744.png|alt=Red]]
+|-
+! style="text-align:center;"|'''Orange'''
+! style="text-align:center;"|[[https://user-images.githubusercontent.com/7290097/147689173-80b8e15a-97c8-4487-831e-8baf72cdb589.png|alt=Orange]]
+|-
+! style="text-align:center;"|'''Yellow'''
+! style="text-align:center;"|[[https://user-images.githubusercontent.com/7290097/147689195-c2068b94-5358-47c9-8c5f-62bd2710a686.png|alt=Yellow]]
+|-
+! style="text-align:center;"|'''Green'''
+! style="text-align:center;"|[[https://user-images.githubusercontent.com/7290097/147689250-1bbb1d02-ebf6-4a2d-8eb5-57380e6f3942.png|alt=Green]]
+|-
+! style="text-align:center;"|'''Mint'''
+! style="text-align:center;"|[[https://user-images.githubusercontent.com/7290097/147689282-e3fbc335-9cef-4cc3-b0d7-4762a834d319.png|alt=Mint]]
+|-
+! style="text-align:center;"|'''Aqua'''
+! style="text-align:center;"|[[https://user-images.githubusercontent.com/7290097/147689363-5b20fcdb-50a4-405b-bef7-5eae0fb02a57.png|alt=Aqua]]
+|-
+! style="text-align:center;"|'''Blue'''
+! style="text-align:center;"|[[https://user-images.githubusercontent.com/7290097/147689392-08599097-35e5-44f9-ae48-e26a5d463947.png|alt=Blue]]
+|-
+! style="text-align:center;"|'''Purple'''
+! style="text-align:center;"|[[https://user-images.githubusercontent.com/7290097/147689405-f2e43a0a-7630-408b-823e-03987d41f9f7.png|alt=Purple]]
+|-
+! style="text-align:center;"|'''Pink'''
+! style="text-align:center;"|[[https://user-images.githubusercontent.com/7290097/147689428-54976393-f1f7-49d2-8366-7be0a2ea1a06.png|alt=Pink]]
+|-
+! style="text-align:center;"|'''Grey'''
+! style="text-align:center;"|[[https://user-images.githubusercontent.com/7290097/147689525-34cca4d6-7022-4e9e-9b0d-cd702b9f3bb6.png|alt=Grey]]
 |}
 
 ‎<br />
@@ -140,11 +182,15 @@
 
 ==== Background Horizontal Alignment ====
 {|
+|colspan="2"|'''Description'''
+|-
+|colspan="2"|Aligns the header container horizontally along the page width.
+|-
 |'''Option'''
 |'''Screenshot'''
 |-
 |'''Left'''
-|[[https://user-images.githubusercontent.com/7290097/147257911-bc2f6ec1-bac2-40e5-b17b-e8afec2f4715.png|alt=Left]]
+|[[https://user-images.githubusercontent.com/7290097/147685528-fb80899f-008b-494d-816e-0bde8754416f.png|alt=Left]]
 |-
 |'''Center'''
 |[[https://user-images.githubusercontent.com/7290097/147257989-d17f975f-bd59-434d-a60a-ad2269513dde.png|alt=Center]]
