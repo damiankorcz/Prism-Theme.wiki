@@ -1,0 +1,7 @@
+= Welcome to the Prism Theme wiki! =
+
+[[https://raw.githubusercontent.com/damiankorcz/Obsidian-Prism/main/assets/screenshots/Community%20Themes%20Screenshot.png|100px|alt=Prism Header Image]]
+
+<br \>
+
+Use the sidebar navigation to explore all of the options available in the theme.
