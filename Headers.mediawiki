@@ -47,6 +47,10 @@
 |'''Description'''
 |-
 |This option controls the opacity of the text. It works on any option selected in the Text Color Preset.
+|-
+! style="text-align:center;"|'''Demonstration'''
+|-
+! style="text-align:center;"|[[https://user-images.githubusercontent.com/7290097/147682041-456eb62a-7584-448e-9136-06d13a8db248.gif|alt=Text Opacity]]
 |}
 
 ‎<br />
@@ -108,6 +112,10 @@
 |'''Description'''
 |-
 |This option controls the opacity of the Background. It works on any option selected in the Background Color Preset.
+|-
+! style="text-align:center;"|'''Demonstration'''
+|-
+! style="text-align:center;"|[[https://user-images.githubusercontent.com/7290097/147682261-3d058733-6aff-48ae-ad5a-1d0f8848ed95.gif|alt=Background Opacity]]
 |}
 
 ‎<br />
@@ -207,7 +215,12 @@
 |'''Description'''
 |-
 | Adjusts the thickness of the border.
+|-
+! style="text-align:center;"|'''Demonstration'''
+|-
+! style="text-align:center;"|[[https://user-images.githubusercontent.com/7290097/147683029-d8816651-ad9c-43d9-858b-688e0ea597f0.gif|alt=Border Width]]
 |}
+
 
 ‎<br />
 
@@ -216,12 +229,20 @@
 |'''Description'''
 |-
 | This option controls the opacity of the Border. It works on any option selected in the Border Color Preset.
+|-
+! style="text-align:center;"|'''Demonstration'''
+|-
+! style="text-align:center;"|[[https://user-images.githubusercontent.com/7290097/147682638-d22018e2-1804-4122-bc64-973044dac6d6.gif|alt=Border Opacity]]
 |}
 
 ‎<br />
 
 ==== Border Radius ====
 {|
+|colspan="2"|'''Description'''
+|-
+|colspan="2"|Change the radius of the border around the header container.
+|-
 |'''Option'''
 |'''Screenshot'''
 |-
