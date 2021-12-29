@@ -1,20 +1,27 @@
 = Light/Dark Theme =
 == Accent Style ==
 {|
-|colspan="5"|'''Description'''
+|colspan="2"|'''Description'''
 |-
-|colspan="5"|Select from 5 different Accent Styles. This option applies to various elements through out the UI. 
+|colspan="2"|Select from 5 different Accent Styles. This option applies to various elements through out the UI. 
+|-
+
+! style="text-align:center;"|'''Option'''
+! style="text-align:center;"|'''Screenshot'''
 |-
 ! style="text-align:center;"|'''Text Only'''
-! style="text-align:center;"|'''Border Only'''
-! style="text-align:center;"|'''Border & Text'''
-! style="text-align:center;"|'''Filled'''
-! style="text-align:center;"|'''Border & Filled'''
-|-
 ! style="text-align:center;"|[[https://user-images.githubusercontent.com/7290097/147367970-e22790af-13ff-4478-bd56-7292decec37a.png|alt=Text Only]]
+|-
+! style="text-align:center;"|'''Border Only'''
 ! style="text-align:center;"|[[https://user-images.githubusercontent.com/7290097/147368005-da0fd305-ff91-4093-b89f-e7486bb54ff5.png|alt=Border Only]]
+|-
+! style="text-align:center;"|'''Border & Text'''
 ! style="text-align:center;"|[[https://user-images.githubusercontent.com/7290097/147368017-0d7ec8f1-9323-4474-9852-29fb38a9709c.png|alt=Border & Text]]
+|-
+! style="text-align:center;"|'''Filled'''
 ! style="text-align:center;"|[[https://user-images.githubusercontent.com/7290097/147368023-ca898610-6a0e-4b44-9df4-ce56149a0652.png|alt=Filled]]
+|-
+! style="text-align:center;"|'''Border & Filled'''
 ! style="text-align:center;"|[[https://user-images.githubusercontent.com/7290097/147368037-e824f1da-459d-4d31-b855-e89a20be82c3.png|alt=Border & Filled]]
 |}
 
@@ -25,6 +32,10 @@
 |colspan="2"|'''Description'''
 |-
 |colspan="2"|Select from 10 different Accent Color Presets. There is also a <code>Custom</code> option which lets you select your own accent color in the <code>Custom Accent Color</code> setting below. The preset colors are tested and tuned to work perfectly with the theme.
+|-
+
+! style="text-align:center;"|'''Option'''
+! style="text-align:center;"|'''Screenshot'''
 |-
 ! style="text-align:center;"|'''Red'''
 ! style="text-align:center;"|[[https://user-images.githubusercontent.com/7290097/147368467-bf51afae-759c-4490-933d-df31ef159f0d.png|alt=Red]]
