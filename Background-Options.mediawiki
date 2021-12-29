@@ -5,6 +5,9 @@
 |-
 |colspan="2"| Select what type of background you would like behind all the containerised elements.
 |-
+! style="text-align:center;"|'''Option'''
+! style="text-align:center;"|'''Screenshot'''
+|-
 ! style="text-align:center;"|'''Solid Color'''
 ! style="text-align:center;"|[[https://user-images.githubusercontent.com/7290097/147414190-9cb632d8-c522-46cc-942f-f1254046cc3c.png|alt=Solid Color]]
 |-
