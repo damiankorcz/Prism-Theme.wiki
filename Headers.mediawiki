@@ -77,9 +77,15 @@
 
 ==== Text Custom Color ====
 {|
-|'''Description'''
+|colspan="2"|'''Description'''
 |-
-|Make sure you selected <code>Custom</code> in the corresponding header's Text Color Preset option for this to work. This option allows you to pick your own custom color used for the text.
+|colspan="2"|Make sure you selected <code>Custom</code> in the corresponding header's Text Color Preset option for this to work. This option allows you to pick your own custom color used for the text.
+|-
+! style="text-align:center;"|'''Color Picker'''
+! style="text-align:center;"|[[https://user-images.githubusercontent.com/7290097/147688906-8d3fdd79-3590-47d0-ac88-2ecfb4f7c40d.png|alt=Color Picker]]
+|-
+! style="text-align:center;"|'''Screenshot'''
+! style="text-align:center;"|[[https://user-images.githubusercontent.com/7290097/147688931-247e0fc0-eaa4-407a-bc53-4cbbbcfd1b4c.png|alt=Screenshot]]
 |}
 
 ‎<br />
@@ -124,27 +130,76 @@
 
 ==== Background Style ====
 {|
-|'''Description'''
+|colspan="2"|'''Description'''
 |-
-|<code>None</code> option disables the background and <code>Solid</code> enables a solid color background. Make sure to set this setting to <code>None</code> along with the same setting for the Border to disable the padding around the text if you want to have just the text styled and have it align with other text on the page.
+|colspan="2"|<code>None</code> option disables the background and <code>Solid</code> enables a solid color background. Make sure to set this setting to <code>None</code> along with the same setting for the Border to disable the padding around the text if you want to have just the text styled and have it align with other text on the page.
+|-
+| '''None'''
+|[[https://user-images.githubusercontent.com/7290097/147694657-5d18a197-720c-46bc-929d-9861022dd148.png|alt=None]]
+|-  
+| '''Solid'''
+|[[https://user-images.githubusercontent.com/7290097/147694542-7c10ae2e-00d8-4ff9-9e00-e92f3ccff1d4.png|alt=Solid]]
 |}
 
 ‎<br />
 
 ==== Background Color Preset ====
 {|
-|'''Description'''
+|colspan="2"|'''Description'''
 |-
-|<code>UI Accent Color</code> option will inherit the color used by the UI Accent Color and automatically change according to the selected option. This includes the custom colour selected there.
+|colspan="2"|<code>UI Accent Color</code> option will inherit the color used by the UI Accent Color and automatically change according to the selected option. This includes the custom colour selected there.
+|-
+! style="text-align:center;"|'''Custom'''
+! style="text-align:center;"|[[|alt=Custom]]
+|-
+! style="text-align:center;"|'''UI Accent Color'''
+! style="text-align:center;"|[[|alt=UI Accent Color]]
+|-
+! style="text-align:center;"|'''Red'''
+! style="text-align:center;"|[[|alt=Red]]
+|-
+! style="text-align:center;"|'''Orange'''
+! style="text-align:center;"|[[|alt=Orange]]
+|-
+! style="text-align:center;"|'''Yellow'''
+! style="text-align:center;"|[[|alt=Yellow]]
+|-
+! style="text-align:center;"|'''Green'''
+! style="text-align:center;"|[[|alt=Green]]
+|-
+! style="text-align:center;"|'''Mint'''
+! style="text-align:center;"|[[|alt=Mint]]
+|-
+! style="text-align:center;"|'''Aqua'''
+! style="text-align:center;"|[[|alt=Aqua]]
+|-
+! style="text-align:center;"|'''Blue'''
+! style="text-align:center;"|[[|alt=Blue]]
+|-
+! style="text-align:center;"|'''Purple'''
+! style="text-align:center;"|[[|alt=Purple]]
+|-
+! style="text-align:center;"|'''Pink'''
+! style="text-align:center;"|[[|alt=Pink]]
+|-
+! style="text-align:center;"|'''Grey'''
+! style="text-align:center;"|[[|alt=Grey]]
 |}
+
 
 ‎<br />
 
 ==== Background Custom Color ====
 {|
-|'''Description'''
+|colspan="2"|'''Description'''
 |-
-|Make sure you selected `Custom` in the corresponding header's Background Color Preset option for this to work. This option allows you to pick your own custom color used for the Background.
+|colspan="2"|Make sure you selected `Custom` in the corresponding header's Background Color Preset option for this to work. This option allows you to pick your own custom color used for the Background.
+|-
+! style="text-align:center;"|'''Color Picker'''
+! style="text-align:center;"|[[|alt=Color Picker]]
+|-
+! style="text-align:center;"|'''Screenshot'''
+! style="text-align:center;"|[[|alt=Screenshot]]
 |}
 
 ‎<br />
@@ -240,18 +295,60 @@
 
 ==== Border Color Preset ====
 {|
-|'''Description'''
+|colspan="2"|'''Description'''
 |-
-|<code>UI Accent Color</code> option will inherit the color used by the UI Accent Color and automatically change according to the selected option. This includes the custom colour selected there.
+|colspan="2"|<code>UI Accent Color</code> option will inherit the color used by the UI Accent Color and automatically change according to the selected option. This includes the custom colour selected there.
+|-
+! style="text-align:center;"|'''Custom'''
+! style="text-align:center;"|[[|alt=Custom]]
+|-
+! style="text-align:center;"|'''UI Accent Color'''
+! style="text-align:center;"|[[|alt=UI Accent Color]]
+|-
+! style="text-align:center;"|'''Red'''
+! style="text-align:center;"|[[|alt=Red]]
+|-
+! style="text-align:center;"|'''Orange'''
+! style="text-align:center;"|[[|alt=Orange]]
+|-
+! style="text-align:center;"|'''Yellow'''
+! style="text-align:center;"|[[|alt=Yellow]]
+|-
+! style="text-align:center;"|'''Green'''
+! style="text-align:center;"|[[|alt=Green]]
+|-
+! style="text-align:center;"|'''Mint'''
+! style="text-align:center;"|[[|alt=Mint]]
+|-
+! style="text-align:center;"|'''Aqua'''
+! style="text-align:center;"|[[|alt=Aqua]]
+|-
+! style="text-align:center;"|'''Blue'''
+! style="text-align:center;"|[[|alt=Blue]]
+|-
+! style="text-align:center;"|'''Purple'''
+! style="text-align:center;"|[[|alt=Purple]]
+|-
+! style="text-align:center;"|'''Pink'''
+! style="text-align:center;"|[[|alt=Pink]]
+|-
+! style="text-align:center;"|'''Grey'''
+! style="text-align:center;"|[[|alt=Grey]]
 |}
 
 ‎<br />
 
 ==== Border Custom Color ====
 {|
-|'''Description'''
+|colspan="2"|'''Description'''
 |-
-| Make sure you selected <code>Custom</code> in the corresponding header's Border Color Preset option for this to work. This option allows you to pick your own custom color used for the Border.
+|colspan="2"| Make sure you selected <code>Custom</code> in the corresponding header's Border Color Preset option for this to work. This option allows you to pick your own custom color used for the Border.
+|-
+! style="text-align:center;"|'''Color Picker'''
+! style="text-align:center;"|[[|alt=Color Picker]]
+|-
+! style="text-align:center;"|'''Screenshot'''
+! style="text-align:center;"|[[|alt=Screenshot]]
 |}
 
 ‎<br />
