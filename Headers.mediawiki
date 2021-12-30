@@ -45,7 +45,7 @@
 ! style="text-align:center;"|[[https://user-images.githubusercontent.com/7290097/147688931-247e0fc0-eaa4-407a-bc53-4cbbbcfd1b4c.png|alt=]]
 |-
 ! style="text-align:center;"|'''UI Accent Color'''
-! style="text-align:center;"|[[https://user-images.githubusercontent.com/7290097/147689050-92c531bc-0228-4ea0-9cba-888c6fceafa4.png|alt=UI Accent Color]]
+! style="text-align:center;"|[[https://user-images.githubusercontent.com/7290097/147714784-6fe4d6cb-6874-478e-abab-df6c5d87be99.gif|alt=UI Accent Color]]
 |-
 ! style="text-align:center;"|'''Red'''
 ! style="text-align:center;"|[[https://user-images.githubusercontent.com/7290097/147689078-b8b60f11-136c-476c-b4a5-58ef27c94744.png|alt=Red]]
@@ -161,40 +161,40 @@
 ! style="text-align:center;"|'''Screenshot'''
 |-
 ! style="text-align:center;"|'''Custom'''
-! style="text-align:center;"|[[|alt=Custom]]
+! style="text-align:center;"|[[https://user-images.githubusercontent.com/7290097/147714409-f7fb9622-4cd1-4743-9a95-ad14544caeb0.png|alt=Custom]]
 |-
 ! style="text-align:center;"|'''UI Accent Color'''
-! style="text-align:center;"|[[|alt=UI Accent Color]]
+! style="text-align:center;"|[[https://user-images.githubusercontent.com/7290097/147714605-7243d7bd-d716-428c-8bb7-f77531ac6354.gif|alt=UI Accent Color]]
 |-
 ! style="text-align:center;"|'''Red'''
-! style="text-align:center;"|[[|alt=Red]]
+! style="text-align:center;"|[[https://user-images.githubusercontent.com/7290097/147714888-e6fd68da-5649-40ce-ac38-ce0b7cf68fc1.png|alt=Red]]
 |-
 ! style="text-align:center;"|'''Orange'''
-! style="text-align:center;"|[[|alt=Orange]]
+! style="text-align:center;"|[[https://user-images.githubusercontent.com/7290097/147714927-ffc6cb2a-2559-44d0-9c17-72f57ec2cee1.png|alt=Orange]]
 |-
 ! style="text-align:center;"|'''Yellow'''
-! style="text-align:center;"|[[|alt=Yellow]]
+! style="text-align:center;"|[[https://user-images.githubusercontent.com/7290097/147714949-fd1aa25d-3ddb-43dd-a3bd-488052c4f02d.png|alt=Yellow]]
 |-
 ! style="text-align:center;"|'''Green'''
-! style="text-align:center;"|[[|alt=Green]]
+! style="text-align:center;"|[[https://user-images.githubusercontent.com/7290097/147714987-e618f35f-ab48-4830-be1d-39e414d7b3a5.png|alt=Green]]
 |-
 ! style="text-align:center;"|'''Mint'''
-! style="text-align:center;"|[[|alt=Mint]]
+! style="text-align:center;"|[[https://user-images.githubusercontent.com/7290097/147715027-3265fab8-2c56-4a7f-8597-dae29b1b062e.png|alt=Mint]]
 |-
 ! style="text-align:center;"|'''Aqua'''
-! style="text-align:center;"|[[|alt=Aqua]]
+! style="text-align:center;"|[[https://user-images.githubusercontent.com/7290097/147715042-3ef6494f-8114-4069-9da7-ab013a9fce7b.png|alt=Aqua]]
 |-
 ! style="text-align:center;"|'''Blue'''
-! style="text-align:center;"|[[|alt=Blue]]
+! style="text-align:center;"|[[https://user-images.githubusercontent.com/7290097/147715077-2e7f6a85-3193-4689-91a2-17587e5583c2.png|alt=Blue]]
 |-
 ! style="text-align:center;"|'''Purple'''
-! style="text-align:center;"|[[|alt=Purple]]
+! style="text-align:center;"|[[https://user-images.githubusercontent.com/7290097/147715100-e518ee08-ed18-481d-bc13-547bcbb5df0f.png|alt=Purple]]
 |-
 ! style="text-align:center;"|'''Pink'''
-! style="text-align:center;"|[[|alt=Pink]]
+! style="text-align:center;"|[[https://user-images.githubusercontent.com/7290097/147715121-b9181a79-760e-4a8f-aa89-e8ec11049afd.png|alt=Pink]]
 |-
 ! style="text-align:center;"|'''Grey'''
-! style="text-align:center;"|[[|alt=Grey]]
+! style="text-align:center;"|[[https://user-images.githubusercontent.com/7290097/147715148-4ab3a544-a913-4520-b668-160d664a75d0.png|alt=Grey]]
 |}
 
 
@@ -207,10 +207,10 @@
 |colspan="2"|Make sure you selected `Custom` in the corresponding header's Background Color Preset option for this to work. This option allows you to pick your own custom color used for the Background.
 |-
 ! style="text-align:center;"|'''Color Picker'''
-! style="text-align:center;"|[[|alt=Color Picker]]
+! style="text-align:center;"|[[https://user-images.githubusercontent.com/7290097/147714375-57513e5b-363f-43ff-a35d-775154a7ba51.png|alt=Color Picker]]
 |-
 ! style="text-align:center;"|'''Screenshot'''
-! style="text-align:center;"|[[|alt=Screenshot]]
+! style="text-align:center;"|[[https://user-images.githubusercontent.com/7290097/147714409-f7fb9622-4cd1-4743-9a95-ad14544caeb0.png|alt=Screenshot]]
 |}
 
 ‎<br />
@@ -314,40 +314,40 @@
 ! style="text-align:center;"|'''Screenshot'''
 |-
 ! style="text-align:center;"|'''Custom'''
-! style="text-align:center;"|[[|alt=Custom]]
+! style="text-align:center;"|[[https://user-images.githubusercontent.com/7290097/147713749-49c5a2f8-0846-4af2-ab67-0dcdd838be9d.png|alt=Custom]]
 |-
 ! style="text-align:center;"|'''UI Accent Color'''
-! style="text-align:center;"|[[|alt=UI Accent Color]]
+! style="text-align:center;"|[[https://user-images.githubusercontent.com/7290097/147714694-da9a6908-926a-4082-9f88-5f2429bf1b63.gif|alt=UI Accent Color]]
 |-
 ! style="text-align:center;"|'''Red'''
-! style="text-align:center;"|[[|alt=Red]]
+! style="text-align:center;"|[[https://user-images.githubusercontent.com/7290097/147713885-7c206538-ad46-44b7-96fe-e3fc897e5765.png|alt=Red]]
 |-
 ! style="text-align:center;"|'''Orange'''
-! style="text-align:center;"|[[|alt=Orange]]
+! style="text-align:center;"|[[https://user-images.githubusercontent.com/7290097/147713947-a098e078-9395-4ae9-af5c-a3a4e0080b6a.png|alt=Orange]]
 |-
 ! style="text-align:center;"|'''Yellow'''
-! style="text-align:center;"|[[|alt=Yellow]]
+! style="text-align:center;"|[[https://user-images.githubusercontent.com/7290097/147714005-acb03c9f-0b77-492a-84fc-481817f74aac.png|alt=Yellow]]
 |-
 ! style="text-align:center;"|'''Green'''
-! style="text-align:center;"|[[|alt=Green]]
+! style="text-align:center;"|[[https://user-images.githubusercontent.com/7290097/147714019-64f65860-b767-4142-ae5c-a5e918b2a71f.png|alt=Green]]
 |-
 ! style="text-align:center;"|'''Mint'''
-! style="text-align:center;"|[[|alt=Mint]]
+! style="text-align:center;"|[[https://user-images.githubusercontent.com/7290097/147714050-d3bc0f39-4eda-4e9a-98d4-cad4e091ad76.png|alt=Mint]]
 |-
 ! style="text-align:center;"|'''Aqua'''
-! style="text-align:center;"|[[|alt=Aqua]]
+! style="text-align:center;"|[[https://user-images.githubusercontent.com/7290097/147714077-bec58ac7-8d8f-4bd8-b962-60b976f69ef6.png|alt=Aqua]]
 |-
 ! style="text-align:center;"|'''Blue'''
-! style="text-align:center;"|[[|alt=Blue]]
+! style="text-align:center;"|[[https://user-images.githubusercontent.com/7290097/147714111-69288840-1fc9-4016-88f6-5f5584f726d4.png|alt=Blue]]
 |-
 ! style="text-align:center;"|'''Purple'''
-! style="text-align:center;"|[[|alt=Purple]]
+! style="text-align:center;"|[[https://user-images.githubusercontent.com/7290097/147714145-d89dfae6-d8c3-4591-aadb-2ea52ace0dc0.png|alt=Purple]]
 |-
 ! style="text-align:center;"|'''Pink'''
-! style="text-align:center;"|[[|alt=Pink]]
+! style="text-align:center;"|[[https://user-images.githubusercontent.com/7290097/147714200-3651a1bd-39f5-4d6e-875f-b3022cf8b6ee.png|alt=Pink]]
 |-
 ! style="text-align:center;"|'''Grey'''
-! style="text-align:center;"|[[|alt=Grey]]
+! style="text-align:center;"|[[https://user-images.githubusercontent.com/7290097/147714254-28f9d4b2-d186-4a40-9eb3-e7fe86529103.png|alt=Grey]]
 |}
 
 ‎<br />
@@ -359,10 +359,10 @@
 |colspan="2"| Make sure you selected <code>Custom</code> in the corresponding header's Border Color Preset option for this to work. This option allows you to pick your own custom color used for the Border.
 |-
 ! style="text-align:center;"|'''Color Picker'''
-! style="text-align:center;"|[[|alt=Color Picker]]
+! style="text-align:center;"|[[https://user-images.githubusercontent.com/7290097/147714292-51b2d087-b670-4c4e-b180-d9c42dc858a3.png|alt=Color Picker]]
 |-
 ! style="text-align:center;"|'''Screenshot'''
-! style="text-align:center;"|[[|alt=Screenshot]]
+! style="text-align:center;"|[[https://user-images.githubusercontent.com/7290097/147713749-49c5a2f8-0846-4af2-ab67-0dcdd838be9d.png|alt=Screenshot]]
 |}
 
 ‎<br />
