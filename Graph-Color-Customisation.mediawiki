@@ -1,30 +1,107 @@
 = Light/Dark Theme =
 
 == Graph Note Color ==
+{|
+|colspan="2"|'''Description'''
+|-
+|colspan="2"|The color of the Graph Node representing a note file.
+|-
+! style="text-align:center;"|'''Color Picker'''
+! style="text-align:center;"|[[|alt=Color Picker]]
+|-
+! style="text-align:center;"|'''Screenshot'''
+! style="text-align:center;"|[[|alt=Screenshot]]
+|}
 
 <br />
 
 == Graph Note Focused Color ==
+{|
+|colspan="2"|'''Description'''
+|-
+|colspan="2"|The color of the Graph Node representing currently focused note file.
+|-
+! style="text-align:center;"|'''Color Picker'''
+! style="text-align:center;"|[[|alt=Color Picker]]
+|-
+! style="text-align:center;"|'''Screenshot'''
+! style="text-align:center;"|[[|alt=Screenshot]]
+|}
 
 <br />
 
 == Graph Tag Color ==
+{|
+|colspan="2"|'''Description'''
+|-
+|colspan="2"|The color of the Graph Node representing a tag.
+|-
+! style="text-align:center;"|'''Color Picker'''
+! style="text-align:center;"|[[|alt=Color Picker]]
+|-
+! style="text-align:center;"|'''Screenshot'''
+! style="text-align:center;"|[[|alt=Screenshot]]
+|}
 
 <br />
 
 == Graph Attachment Color ==
+{|
+|colspan="2"|'''Description'''
+|-
+|colspan="2"|The color of the Graph Node representing an attachment.
+|-
+! style="text-align:center;"|'''Color Picker'''
+! style="text-align:center;"|[[|alt=Color Picker]]
+|-
+! style="text-align:center;"|'''Screenshot'''
+! style="text-align:center;"|[[|alt=Screenshot]]
+|}
 
 <br />
 
 == Graph Unresolved Color ==
+{|
+|colspan="2"|'''Description'''
+|-
+|colspan="2"|The color of the Graph Node representing an unresolved note.
+|-
+! style="text-align:center;"|'''Color Picker'''
+! style="text-align:center;"|[[|alt=Color Picker]]
+|-
+! style="text-align:center;"|'''Screenshot'''
+! style="text-align:center;"|[[|alt=Screenshot]]
+|}
 
 <br />
 
 == Graph Highlight Color ==
+{|
+|colspan="2"|'''Description'''
+|-
+|colspan="2"|The color of the Graph Node when highlighted.
+|-
+! style="text-align:center;"|'''Color Picker'''
+! style="text-align:center;"|[[|alt=Color Picker]]
+|-
+! style="text-align:center;"|'''Screenshot'''
+! style="text-align:center;"|[[|alt=Screenshot]]
+|}
 
 <br />
 
 == Graph Highlight Line Color ==
+{|
+|colspan="2"|'''Description'''
+|-
+|colspan="2"|The color of the lines connected to a highlighted Graph Node.
+|-
+! style="text-align:center;"|'''Color Picker'''
+! style="text-align:center;"|[[|alt=Color Picker]]
+|-
+! style="text-align:center;"|'''Screenshot'''
+! style="text-align:center;"|[[|alt=Screenshot]]
+|}
 
 <br />
 
