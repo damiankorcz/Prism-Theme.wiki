@@ -9,7 +9,8 @@
 > [Headers](https://github.com/damiankorcz/Prism-Theme/wiki/Headers) <br/>
 > [Mark Highlight](https://github.com/damiankorcz/Prism-Theme/wiki/Mark-Highlight) <br/>
 
-### [🧠 Graph View](https://github.com/damiankorcz/Prism-Theme/wiki/Graph-View)
+### 🧠 Graph View
+> [Graph Color Customisation](https://github.com/damiankorcz/Prism-Theme/wiki/Graph-Color-Customisation) <br/>
 
 ### 👤 User Interface
 > [Accent Colors and Styles](https://github.com/damiankorcz/Prism-Theme/wiki/Accent-Colors-and-Styles) <br/>
