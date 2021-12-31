@@ -30,7 +30,7 @@
 {|
 |colspan="2"|'''Description'''
 |-
-|colspan="2"|<code>Light</code> and <code>Dark</code> options help with contrasting the text against a coloured background. <code>UI Accent Color</code> option will inherit the color used by the UI Accent Color and automatically change according to the selected option. This includes the custom colour selected there. The 10 preset colors are a darker shade so if you select the same preset color for text, background and border it will look correct.
+|colspan="2"|<code>Light</code> and <code>Dark</code> options help with contrasting the text against a colored background. <code>UI Accent Color</code> option will inherit the color used by the UI Accent Color and automatically change according to the selected option. This includes the custom color selected there. The 10 preset colors are a darker shade so if you select the same preset color for text, background and border it will look correct.
 |-
 ! style="text-align:center;"|'''Option'''
 ! style="text-align:center;"|'''Screenshot'''
@@ -131,6 +131,123 @@
 
 ‎<br />
 
+=== Header Underline ===
+
+==== Underline Style ====
+{|
+|colspan="2"|'''Description'''
+|-
+|colspan="2"|<code>None</code> option disables the underline and <code>Solid</code> enables a solid color underline.
+|-
+! style="text-align:center;"|'''Option'''
+! style="text-align:center;"|'''Screenshot'''
+|-
+! style="text-align:center;"| '''None'''
+! style="text-align:center;"|[[|alt=None]]
+|-  
+! style="text-align:center;"| '''Solid'''
+! style="text-align:center;"|[[|alt=Solid]]
+|}
+
+‎<br />
+
+==== Underline Color Preset ====
+{|
+|colspan="2"|'''Description'''
+|-
+|colspan="2"|<code>UI Accent Color</code> option will inherit the color used by the UI Accent Color and automatically change according to the selected option. This includes the custom color selected there.
+|-
+! style="text-align:center;"|'''Option'''
+! style="text-align:center;"|'''Screenshot'''
+|-
+! style="text-align:center;"|'''Light'''
+! style="text-align:center;"|[[|alt=Light]]
+|-
+! style="text-align:center;"|'''Dark'''
+! style="text-align:center;"|[[|alt=Dark]]
+|-
+! style="text-align:center;"|'''Custom'''
+! style="text-align:center;"|[[|alt=Custom]]
+|-
+! style="text-align:center;"|'''UI Accent Color'''
+! style="text-align:center;"|[[|alt=UI Accent Color]]
+|-
+! style="text-align:center;"|'''Red'''
+! style="text-align:center;"|[[|alt=Red]]
+|-
+! style="text-align:center;"|'''Orange'''
+! style="text-align:center;"|[[|alt=Orange]]
+|-
+! style="text-align:center;"|'''Yellow'''
+! style="text-align:center;"|[[|alt=Yellow]]
+|-
+! style="text-align:center;"|'''Green'''
+! style="text-align:center;"|[[|alt=Green]]
+|-
+! style="text-align:center;"|'''Mint'''
+! style="text-align:center;"|[[|alt=Mint]]
+|-
+! style="text-align:center;"|'''Aqua'''
+! style="text-align:center;"|[[|alt=Aqua]]
+|-
+! style="text-align:center;"|'''Blue'''
+! style="text-align:center;"|[[|alt=Blue]]
+|-
+! style="text-align:center;"|'''Purple'''
+! style="text-align:center;"|[[|alt=Purple]]
+|-
+! style="text-align:center;"|'''Pink'''
+! style="text-align:center;"|[[|alt=Pink]]
+|-
+! style="text-align:center;"|'''Grey'''
+! style="text-align:center;"|[[|alt=Grey]]
+|}
+
+‎<br />
+
+==== Underline Custom Color ====
+{|
+|colspan="2"|'''Description'''
+|-
+|colspan="2"|Make sure you selected <code>Custom</code> in the corresponding header's Underline Color Preset option for this to work. This option allows you to pick your own custom color used for the Background.
+|-
+! style="text-align:center;"|'''Color Picker'''
+! style="text-align:center;"|[[|alt=Color Picker]]
+|-
+! style="text-align:center;"|'''Screenshot'''
+! style="text-align:center;"|[[|alt=Screenshot]]
+|}
+
+‎<br />
+
+==== Underline Opacity (%) ====
+{|
+|'''Description'''
+|-
+|This option controls the opacity of the Underline. It works on any option selected in the Underline Color Preset.
+|-
+! style="text-align:center;"|'''Demonstration'''
+|-
+! style="text-align:center;"|[[|alt=Underline Opacity]]
+|}
+
+‎<br />
+
+==== Underline Thickness (px) ====
+{|
+|colspan="2"|'''Description'''
+|-
+|colspan="2"|Adjusts the width of the background around the text.
+|-
+! style="text-align:center;"|'''Demonstration'''
+|-
+! style="text-align:center;"|[[|alt=Underline Thickness]]
+|}
+
+----
+
+‎<br />
+
 === Header Background ===
 
 ==== Background Style ====
@@ -155,7 +272,7 @@
 {|
 |colspan="2"|'''Description'''
 |-
-|colspan="2"|<code>UI Accent Color</code> option will inherit the color used by the UI Accent Color and automatically change according to the selected option. This includes the custom colour selected there.
+|colspan="2"|<code>UI Accent Color</code> option will inherit the color used by the UI Accent Color and automatically change according to the selected option. This includes the custom color selected there.
 |-
 ! style="text-align:center;"|'''Option'''
 ! style="text-align:center;"|'''Screenshot'''
@@ -197,14 +314,13 @@
 ! style="text-align:center;"|[[https://user-images.githubusercontent.com/7290097/147715148-4ab3a544-a913-4520-b668-160d664a75d0.png|alt=Grey]]
 |}
 
-
 ‎<br />
 
 ==== Background Custom Color ====
 {|
 |colspan="2"|'''Description'''
 |-
-|colspan="2"|Make sure you selected `Custom` in the corresponding header's Background Color Preset option for this to work. This option allows you to pick your own custom color used for the Background.
+|colspan="2"|Make sure you selected <code>Custom</code> in the corresponding header's Background Color Preset option for this to work. This option allows you to pick your own custom color used for the Background.
 |-
 ! style="text-align:center;"|'''Color Picker'''
 ! style="text-align:center;"|[[https://user-images.githubusercontent.com/7290097/147714375-57513e5b-363f-43ff-a35d-775154a7ba51.png|alt=Color Picker]]
@@ -275,7 +391,7 @@
 {|
 |colspan="2"|'''Description'''
 |-
-|colspan="2"|Make sure to set this setting to `None` along with the same setting for the Background to disable the padding around the text if you want to have just the text styled and have it align with other text on the page.
+|colspan="2"|Make sure to set this setting to <code>None</code> along with the same setting for the Background to disable the padding around the text if you want to have just the text styled and have it align with other text on the page.
 |-
 ! style="text-align:center;"|'''Option'''
 ! style="text-align:center;"|'''Screenshot'''
@@ -308,7 +424,7 @@
 {|
 |colspan="2"|'''Description'''
 |-
-|colspan="2"|<code>UI Accent Color</code> option will inherit the color used by the UI Accent Color and automatically change according to the selected option. This includes the custom colour selected there.
+|colspan="2"|<code>UI Accent Color</code> option will inherit the color used by the UI Accent Color and automatically change according to the selected option. This includes the custom color selected there.
 |-
 ! style="text-align:center;"|'''Option'''
 ! style="text-align:center;"|'''Screenshot'''
