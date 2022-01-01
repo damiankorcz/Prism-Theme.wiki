@@ -23,10 +23,13 @@
 |-
 |colspan="2"|Make sure you selected 'Solid Color' in Dark Theme Background Type for this to work.
 |-
+! style="text-align:center;"|'''Option'''
+! style="text-align:center;"|'''Screenshot'''
+|-
 ! style="text-align:center;"|'''Color Picker'''
 ! style="text-align:center;"|[[https://user-images.githubusercontent.com/7290097/147414802-84c1efee-495f-4352-bf0d-061c0576c928.png|alt=Color Picker]]
 |-
-! style="text-align:center;"|'''Screenshot'''
+! style="text-align:center;"|'''Example'''
 ! style="text-align:center;"|[[https://user-images.githubusercontent.com/7290097/147414806-e234a802-e4b1-402f-9dc1-bc3464bfe9c1.png|alt=Screenshot]]
 |}
 
