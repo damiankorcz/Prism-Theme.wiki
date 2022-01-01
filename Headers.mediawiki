@@ -89,7 +89,7 @@
 ! style="text-align:center;"|'''Color Picker'''
 ! style="text-align:center;"|[[https://user-images.githubusercontent.com/7290097/147688906-8d3fdd79-3590-47d0-ac88-2ecfb4f7c40d.png|alt=Color Picker]]
 |-
-! style="text-align:center;"|'''Screenshot'''
+! style="text-align:center;"|'''Example'''
 ! style="text-align:center;"|[[https://user-images.githubusercontent.com/7290097/147688931-247e0fc0-eaa4-407a-bc53-4cbbbcfd1b4c.png|alt=Screenshot]]
 |}
 
@@ -223,7 +223,7 @@
 ! style="text-align:center;"|'''Color Picker'''
 ! style="text-align:center;"|[[https://user-images.githubusercontent.com/7290097/147859067-7a0ec2ff-dea9-48e8-9c10-3a9e8d3151cd.png|alt=Color Picker]]
 |-
-! style="text-align:center;"|'''Screenshot'''
+! style="text-align:center;"|'''Example'''
 ! style="text-align:center;"|[[https://user-images.githubusercontent.com/7290097/147859075-888480b9-9070-4daa-b544-3f3dedc48806.png|alt=Screenshot]]
 |}
 
@@ -334,7 +334,7 @@
 ! style="text-align:center;"|'''Color Picker'''
 ! style="text-align:center;"|[[https://user-images.githubusercontent.com/7290097/147714375-57513e5b-363f-43ff-a35d-775154a7ba51.png|alt=Color Picker]]
 |-
-! style="text-align:center;"|'''Screenshot'''
+! style="text-align:center;"|'''Example'''
 ! style="text-align:center;"|[[https://user-images.githubusercontent.com/7290097/147714409-f7fb9622-4cd1-4743-9a95-ad14544caeb0.png|alt=Screenshot]]
 |}
 
@@ -486,7 +486,7 @@
 ! style="text-align:center;"|'''Color Picker'''
 ! style="text-align:center;"|[[https://user-images.githubusercontent.com/7290097/147714292-51b2d087-b670-4c4e-b180-d9c42dc858a3.png|alt=Color Picker]]
 |-
-! style="text-align:center;"|'''Screenshot'''
+! style="text-align:center;"|'''Example'''
 ! style="text-align:center;"|[[https://user-images.githubusercontent.com/7290097/147713749-49c5a2f8-0846-4af2-ab67-0dcdd838be9d.png|alt=Screenshot]]
 |}
 
