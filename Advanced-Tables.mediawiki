@@ -7,15 +7,19 @@
 
 == Buttons Container Alignment ==
 {|
-|colspan="3"|'''Description'''
+|colspan="2"|'''Description'''
 |-
-|colspan="3"|Change the horizontal alignment of the Advanced Tables buttons container. 
+|colspan="2"|Change the horizontal alignment of the Advanced Tables buttons container. 
+|-
+! style="text-align:center;"|'''Option'''
+! style="text-align:center;"|'''Screenshot'''
 |-
 ! style="text-align:center;"|'''Left'''
-! style="text-align:center;"|'''Center'''
-! style="text-align:center;"|'''Right'''
-|-
 ! style="text-align:center;"|[[https://user-images.githubusercontent.com/7290097/147416094-055ecab5-b5aa-4272-b1cd-48867729866e.png|alt=Left]]
+|-
+! style="text-align:center;"|'''Center'''
 ! style="text-align:center;"|[[https://user-images.githubusercontent.com/7290097/147416068-86f529e4-b055-4e2a-ad3e-55860921860e.png|alt=Center]]
+|-
+! style="text-align:center;"|'''Right'''
 ! style="text-align:center;"|[[https://user-images.githubusercontent.com/7290097/147416116-bc474c73-2cdf-42e4-b4e1-0d9c06e9573f.png|alt=Right]]
 |}
