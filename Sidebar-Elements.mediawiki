@@ -83,6 +83,10 @@
 |'''Description'''
 |-
 |Adjusts the thickness of the Vertical lines.
+|-
+! style="text-align:center;"|'''Demonstration'''
+|-
+! style="text-align:center;"|[[https://user-images.githubusercontent.com/7290097/147859448-657cb75f-7a0b-4be0-aaca-2f3c08c3f2e5.gif|alt=File Explorer Vertical Lines Width]]
 |}
 
 <br />
@@ -204,7 +208,9 @@
 {|
 |colspan="2"|'''Description'''
 |-
-|colspan="2"|Adjusts the thickness of the Vertical lines.
+|colspan="2"|Adjusts the thickness of the Outline Vertical Lines (px).
+|-
+! style="text-align:center;"|'''Demonstration'''
+|-
+! style="text-align:center;"|[[https://user-images.githubusercontent.com/7290097/147859482-602ffc9c-6b62-481f-b98c-ef0993ec4fc2.gif|alt=Outline Vertical Lines Width]]
 |}
-
-
