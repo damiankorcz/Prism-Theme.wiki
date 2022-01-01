@@ -5,7 +5,6 @@
 |-
 |colspan="2"|Select from 5 different Accent Styles. This option applies to various elements through out the UI. 
 |-
-
 ! style="text-align:center;"|'''Option'''
 ! style="text-align:center;"|'''Screenshot'''
 |-
