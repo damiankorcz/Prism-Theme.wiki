@@ -137,16 +137,25 @@
 {|
 |colspan="2"|'''Description'''
 |-
-|colspan="2"|<code>None</code> option disables the underline and <code>Solid</code> enables a solid color underline.
+|colspan="2"|<code>None</code> option disables the underline. All options beside <code>Solid</code> might have some slight issues which are caused by the way they are implemented in the CSS. The <code>Wavy</code> option will likely show the most issues. I recommend keeping the Underline Thickness at 2px for the best result. The option makes use of the [https://www.w3schools.com/cssref/pr_text_text-decoration.asp CSS text-decoration property].
 |-
 ! style="text-align:center;"|'''Option'''
 ! style="text-align:center;"|'''Screenshot'''
 |-
 ! style="text-align:center;"| '''None'''
-! style="text-align:center;"|[[|alt=None]]
+! style="text-align:center;"|[[https://user-images.githubusercontent.com/7290097/147858566-4a85b929-e329-407a-99df-d585d974eec1.png|alt=None]]
 |-  
 ! style="text-align:center;"| '''Solid'''
-! style="text-align:center;"|[[|alt=Solid]]
+! style="text-align:center;"|[[https://user-images.githubusercontent.com/7290097/147858571-c2a25ac6-e4ea-4e93-b45e-dff7c128cb6f.png|alt=Solid]]
+|-  
+! style="text-align:center;"| '''Dotted'''
+! style="text-align:center;"|[[https://user-images.githubusercontent.com/7290097/147858579-d483ff9b-9aec-431d-908c-42083284155f.png|alt=Dotted]]
+|-  
+! style="text-align:center;"| '''Dashed'''
+! style="text-align:center;"|[[https://user-images.githubusercontent.com/7290097/147858588-4dec4887-db42-4b35-a58f-47ed7de57170.png|alt=Dashed]]
+|-  
+! style="text-align:center;"| '''Wavy'''
+! style="text-align:center;"|[[https://user-images.githubusercontent.com/7290097/147858839-df97a590-e74e-4267-930a-1929daae504e.png|alt=Wavy]]
 |}
 
 ‎<br />
@@ -161,46 +170,46 @@
 ! style="text-align:center;"|'''Screenshot'''
 |-
 ! style="text-align:center;"|'''Light'''
-! style="text-align:center;"|[[|alt=Light]]
+! style="text-align:center;"|[[https://user-images.githubusercontent.com/7290097/147858889-8e72dac1-2ddc-4c96-850a-0cb863eaabd3.png|alt=Light]]
 |-
 ! style="text-align:center;"|'''Dark'''
-! style="text-align:center;"|[[|alt=Dark]]
+! style="text-align:center;"|[[https://user-images.githubusercontent.com/7290097/147858903-bb16f752-731b-4d9a-8a94-7852de3ec99c.png|alt=Dark]]
 |-
 ! style="text-align:center;"|'''Custom'''
-! style="text-align:center;"|[[|alt=Custom]]
+! style="text-align:center;"|[[https://user-images.githubusercontent.com/7290097/147859075-888480b9-9070-4daa-b544-3f3dedc48806.png|alt=Custom]]
 |-
 ! style="text-align:center;"|'''UI Accent Color'''
-! style="text-align:center;"|[[|alt=UI Accent Color]]
+! style="text-align:center;"|[[https://user-images.githubusercontent.com/7290097/147858934-e0c686b1-5031-462c-9619-6462d55da237.gif|alt=UI Accent Color]]
 |-
 ! style="text-align:center;"|'''Red'''
-! style="text-align:center;"|[[|alt=Red]]
+! style="text-align:center;"|[[https://user-images.githubusercontent.com/7290097/147858955-3c53e308-a377-45f3-8010-41b94a9170cd.png|alt=Red]]
 |-
 ! style="text-align:center;"|'''Orange'''
-! style="text-align:center;"|[[|alt=Orange]]
+! style="text-align:center;"|[[https://user-images.githubusercontent.com/7290097/147858964-685fb708-5dd9-4077-a246-cb211ab4eb5f.png|alt=Orange]]
 |-
 ! style="text-align:center;"|'''Yellow'''
-! style="text-align:center;"|[[|alt=Yellow]]
+! style="text-align:center;"|[[https://user-images.githubusercontent.com/7290097/147858971-3eeb1e6f-b26c-417d-b13c-1963e202faee.png|alt=Yellow]]
 |-
 ! style="text-align:center;"|'''Green'''
-! style="text-align:center;"|[[|alt=Green]]
+! style="text-align:center;"|[[https://user-images.githubusercontent.com/7290097/147858989-cdc7326e-c11d-4a48-aa3e-eb405ad3c509.png|alt=Green]]
 |-
 ! style="text-align:center;"|'''Mint'''
-! style="text-align:center;"|[[|alt=Mint]]
+! style="text-align:center;"|[[https://user-images.githubusercontent.com/7290097/147859011-e9ce0bce-0a4c-4efa-82d6-9d56512b97ea.png|alt=Mint]]
 |-
 ! style="text-align:center;"|'''Aqua'''
-! style="text-align:center;"|[[|alt=Aqua]]
+! style="text-align:center;"|[[https://user-images.githubusercontent.com/7290097/147859017-64a8b9c1-00a4-4066-b20e-8781d52bcb8a.png|alt=Aqua]]
 |-
 ! style="text-align:center;"|'''Blue'''
-! style="text-align:center;"|[[|alt=Blue]]
+! style="text-align:center;"|[[https://user-images.githubusercontent.com/7290097/147859022-7b6bd0a3-9612-4265-b34b-b648415d2d39.png|alt=Blue]]
 |-
 ! style="text-align:center;"|'''Purple'''
-! style="text-align:center;"|[[|alt=Purple]]
+! style="text-align:center;"|[[https://user-images.githubusercontent.com/7290097/147859027-dce57dce-c690-473e-894b-11aaf5bfb693.png|alt=Purple]]
 |-
 ! style="text-align:center;"|'''Pink'''
-! style="text-align:center;"|[[|alt=Pink]]
+! style="text-align:center;"|[[https://user-images.githubusercontent.com/7290097/147859031-9b437ef3-e563-4bf3-9033-00a43769bd51.png|alt=Pink]]
 |-
 ! style="text-align:center;"|'''Grey'''
-! style="text-align:center;"|[[|alt=Grey]]
+! style="text-align:center;"|[[https://user-images.githubusercontent.com/7290097/147859039-9466ac29-68f4-42f8-ae91-345e63c4a69b.png|alt=Grey]]
 |}
 
 ‎<br />
@@ -212,10 +221,10 @@
 |colspan="2"|Make sure you selected <code>Custom</code> in the corresponding header's Underline Color Preset option for this to work. This option allows you to pick your own custom color used for the Background.
 |-
 ! style="text-align:center;"|'''Color Picker'''
-! style="text-align:center;"|[[|alt=Color Picker]]
+! style="text-align:center;"|[[https://user-images.githubusercontent.com/7290097/147859067-7a0ec2ff-dea9-48e8-9c10-3a9e8d3151cd.png|alt=Color Picker]]
 |-
 ! style="text-align:center;"|'''Screenshot'''
-! style="text-align:center;"|[[|alt=Screenshot]]
+! style="text-align:center;"|[[https://user-images.githubusercontent.com/7290097/147859075-888480b9-9070-4daa-b544-3f3dedc48806.png|alt=Screenshot]]
 |}
 
 ‎<br />
@@ -228,7 +237,7 @@
 |-
 ! style="text-align:center;"|'''Demonstration'''
 |-
-! style="text-align:center;"|[[|alt=Underline Opacity]]
+! style="text-align:center;"|[[https://user-images.githubusercontent.com/7290097/147858652-ef3ac95b-6091-48e3-90c6-905ae818b5cf.gif|alt=Underline Opacity]]
 |}
 
 ‎<br />
@@ -241,7 +250,7 @@
 |-
 ! style="text-align:center;"|'''Demonstration'''
 |-
-! style="text-align:center;"|[[|alt=Underline Thickness]]
+! style="text-align:center;"|[[https://user-images.githubusercontent.com/7290097/147858684-9fd4b213-16bc-448c-a727-c3b1eff42075.gif|alt=Underline Thickness]]
 |}
 
 ----
@@ -548,7 +557,9 @@
 |-
 ! style="text-align:center;"|[[https://user-images.githubusercontent.com/7290097/147293199-1b16d5f4-d5e1-4afe-84cd-35cdec11f937.png]]
 |-
-! style="text-align:center;"|'''Header Text, Background and Border syncing up to the UI Accent Color Preset'''
+! style="text-align:center;"|[[https://user-images.githubusercontent.com/7290097/147859286-4d826436-dd99-46f8-9d5b-21a9f4153ce2.png]]
 |-
-! style="text-align:center;"|[[https://user-images.githubusercontent.com/7290097/147294182-ae97ebe6-7578-49e9-8e0c-dc54fd78c402.gif]]
+! style="text-align:center;"|'''Header Text, Underline, Background and Border syncing up to the UI Accent Color Preset'''
+|-
+! style="text-align:center;"|[[https://user-images.githubusercontent.com/7290097/147859189-d0d92579-40fe-433d-b7e9-c192b8a71ce4.gif]]
 |}
