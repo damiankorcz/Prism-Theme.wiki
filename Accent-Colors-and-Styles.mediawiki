@@ -33,7 +33,6 @@
 |-
 |colspan="2"|Select from 10 different Accent Color Presets. There is also a <code>Custom</code> option which lets you select your own accent color in the <code>Custom Accent Color</code> setting below. The preset colors are tested and tuned to work perfectly with the theme.
 |-
-
 ! style="text-align:center;"|'''Option'''
 ! style="text-align:center;"|'''Screenshot'''
 |-
@@ -78,9 +77,12 @@
 |-
 |colspan="2"|Select a custom color with the Style Settings' Color Picker. Make sure to set the Accent Color Preset setting to the <code>Custom</code> option for this to apply.
 |-
+! style="text-align:center;"|'''Option'''
+! style="text-align:center;"|'''Screenshot'''
+|-
 ! style="text-align:center;"|'''Color Picker'''
 ! style="text-align:center;"|[[https://user-images.githubusercontent.com/7290097/147368788-9d0824b3-8af5-4f9a-a22a-07fd52291ce6.png|alt=Color Picker]]
 |-
-! style="text-align:center;"|'''Screenshot'''
+! style="text-align:center;"|'''Example'''
 ! style="text-align:center;"|[[https://user-images.githubusercontent.com/7290097/147368856-f14f2ddc-7f20-476a-800a-a276d19a6d7c.png|alt=Custom Color Screenshot]]
 |}
