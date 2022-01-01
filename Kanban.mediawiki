@@ -12,6 +12,9 @@
 |-
 |colspan="2"|Change the Light/Dark Theme background of the Kanban board.
 |-
+! style="text-align:center;"|'''Option'''
+! style="text-align:center;"|'''Screenshot'''
+|-
 ! style="text-align:center;"|'''Solid Color'''
 ! style="text-align:center;"|[[https://user-images.githubusercontent.com/7290097/147416401-35983ac3-7d3c-437a-9629-c30269d21382.png|alt=Solid Color]]
 |-
