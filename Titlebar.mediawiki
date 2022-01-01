@@ -4,6 +4,9 @@
 |-
 |colspan="2"|Changes the Titlebar Style to fit the design of your Operating System Titlebar.
 |-
+! style="text-align:center;"|'''Option'''
+! style="text-align:center;"|'''Screenshot'''
+|-
 ! style="text-align:center;"|'''Default'''
 ! style="text-align:center;"|[[https://user-images.githubusercontent.com/7290097/147375368-9c51699d-f836-4928-9990-b3df619538fa.png|alt=Default]]
 |-
@@ -19,10 +22,13 @@
 |-
 |colspan="2"| Hides the Navigation Buttons in the Titlebar. The container holding them remains in case a plugin such as [https://github.com/pjeby/quick-explorer Quick Explorer] utilises it.
 |-
-! style="text-align:center;"|'''Off'''
-! style="text-align:center;"|'''On'''
+! style="text-align:center;"|'''Option'''
+! style="text-align:center;"|'''Screenshot'''
 |-
+! style="text-align:center;"|'''Off'''
 ! style="text-align:center;"|[[https://user-images.githubusercontent.com/7290097/147375402-50bd9ebc-14a6-4bbc-9831-a87dbea34ff8.png|alt=Off]]
+|-
+! style="text-align:center;"|'''On'''
 ! style="text-align:center;"|[[https://user-images.githubusercontent.com/7290097/147375408-3a08173e-a68c-45e6-b428-260ca4a24da1.png|alt=On]]
 |}
 
@@ -34,10 +40,13 @@
 |-
 |colspan="2"| Hides the Title Text.
 |-
-! style="text-align:center;"|'''Off'''
-! style="text-align:center;"|'''On'''
+! style="text-align:center;"|'''Option'''
+! style="text-align:center;"|'''Screenshot'''
 |-
+! style="text-align:center;"|'''Off'''
 ! style="text-align:center;"|[[https://user-images.githubusercontent.com/7290097/147375461-bafaca30-ae3d-4093-85d0-205669f73879.png|alt=Off]]
+|-
+! style="text-align:center;"|'''On'''
 ! style="text-align:center;"|[[https://user-images.githubusercontent.com/7290097/147375470-eb7ef7ff-b126-47c8-a879-5634bdb16d8e.png|alt=On]]
 |}
 
@@ -49,6 +58,9 @@
 |colspan="2"|'''Description'''
 |-
 |colspan="2"|Changes the Titlebar Background to a solid app wide bar container instead of separated containers.
+|-
+! style="text-align:center;"|'''Option'''
+! style="text-align:center;"|'''Screenshot'''
 |-
 ! style="text-align:center;"|'''Off'''
 ! style="text-align:center;"|[[https://user-images.githubusercontent.com/7290097/147375537-7a3bd7ce-c0d8-43dd-bc8c-a92bfd6dd117.png|alt=Off]]
@@ -64,6 +76,9 @@
 |colspan="2"|'''Description'''
 |-
 |colspan="2"|Change between the default color of the Titlebar or set it to a custom color selected in the Titlebar Background Color. This option works on both the Solid and Default Titlebar Background.
+|-
+! style="text-align:center;"|'''Option'''
+! style="text-align:center;"|'''Screenshot'''
 |-
 ! style="text-align:center;"|'''Default'''
 ! style="text-align:center;"|[[https://user-images.githubusercontent.com/7290097/147375552-5c0a6918-d957-44f2-9a27-1cf2e9cb61cc.png|alt=Default]]
@@ -81,10 +96,13 @@
 |-
 |colspan="2"|Select a custom color with the Style Settings' Color Picker. Make sure to set the Titlebar Background Color setting to the <code>Custom</code> option for this to apply.
 |-
+! style="text-align:center;"|'''Option'''
+! style="text-align:center;"|'''Screenshot'''
+|-
 ! style="text-align:center;"|'''Color Picker'''
 ! style="text-align:center;"|[[https://user-images.githubusercontent.com/7290097/147375744-a8182479-f1da-4b6f-8de1-bd5d880648bd.png|alt=Color Picker]]
 |-
-! style="text-align:center;"|'''Screenshot'''
+! style="text-align:center;"|'''Example'''
 ! style="text-align:center;"|[[https://user-images.githubusercontent.com/7290097/147375756-168112e1-6b17-4057-a4ee-31b243cd5486.png|alt=Custom]]
 |}
 
@@ -95,6 +113,9 @@
 |colspan="2"|'''Description'''
 |-
 |colspan="2"|Choose the color used for the Light/Dark Theme Titlebar Text/Icons. This option works on both the Solid and Default Titlebar Background. (Background changed in Light to help showcase the Light text/icons)
+|-
+! style="text-align:center;"|'''Option'''
+! style="text-align:center;"|'''Screenshot'''
 |-
 ! style="text-align:center;"|'''Light'''
 ! style="text-align:center;"|[[https://user-images.githubusercontent.com/7290097/147375894-42395d1a-8b35-4c87-bae8-7e0b0716e4ee.png|alt=Light]]
