@@ -9,7 +9,7 @@
 
 <br />
 
-=== Explicitly supported by the theme. These plugins have been checked to work correctly and might have additional settings in Style Settings ===
+=== Explicitly supported by the theme. These plugins have been checked to work correctly, added styling into the theme to make the look native and/or might have additional settings in Style Settings ===
 {|
 |'''Plugin'''
 |'''Description'''
@@ -25,6 +25,22 @@
 |-
 |[https://github.com/pjeby/quick-explorer '''Quick Explorer''']
 |Menu-based and keyboard-friendly Explorer in the Titlebar.
+|-
+|[https://github.com/liamcain/obsidian-calendar-plugin '''Calendar''']
+|Creates a simple Calendar view for visualizing and navigating between your daily notes.
+|-
+|[https://github.com/chetachiezikeuzor/cMenu-Plugin '''cMenu''']
+|Adds a minimal and user friendly text editor modal for a smoother writing/editing experience.
+|-
+|[https://github.com/graydon/obsidian-dangling-links '''Dangling Links''']
+|Displays the set of dangling links in your current vault in a side-panel.
+|-
+|[https://github.com/pjeby/pane-relief '''Pane Relief''']
+|Adds per-pane navigation history to Obsidian.md.
+|-
+|[https://github.com/deathau/sliding-panes-obsidian '''Sliding Panes''']
+|Changes the way panes in the main workspace are handled. Inspired by the UI of [https://notes.andymatuschak.org/About_these_notes '''Andy Matuschak's notes'''].
 |}
+
 
 If you have any issues with the plugins mentioned above or would like another plugin to be supported by the theme [https://github.com/damiankorcz/Obsidian-Prism/issues Submit an Issue] regarding it.
