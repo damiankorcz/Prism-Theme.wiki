@@ -39,7 +39,7 @@
 |Adds per-pane navigation history to Obsidian.md.
 |-
 |[https://github.com/deathau/sliding-panes-obsidian '''Sliding Panes''']
-|Changes the way panes in the main workspace are handled. Inspired by the UI of [https://notes.andymatuschak.org/About_these_notes '''Andy Matuschak's notes.
+|Changes the way panes in the main workspace are handled. Inspired by the UI of [https://notes.andymatuschak.org/About_these_notes '''Andy Matuschak's notes'''].
 |-
 |[https://github.com/FlorianWoelki/obsidian-icon-folder '''Icon Folder''']
 |Allows you to add icons to your files or folders in the File Explorer.
