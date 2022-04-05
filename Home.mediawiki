@@ -4,4 +4,5 @@
 |[[https://raw.githubusercontent.com/damiankorcz/Obsidian-Prism/main/assets/screenshots/Community%20Themes%20Screenshot.png|alt=Prism Header Image]]
 |-
 ! style="text-align:center;"|== Use the sidebar navigation to explore all of the options available in the theme. ==
+'''Last updated: v1.5.2'''
 |}
