@@ -46,7 +46,27 @@
 |-
 |[https://github.com/esm7/obsidian-map-view '''Map View''']
 |An interactive map view for the Obsidian.md editor. It searches your notes for encoded geolocations (see below) and places them as markers on a map.
+|-
+|[https://github.com/oliveryh/obsidian-emoji-toolbar '''Emoji Toolbar''']
+|Allows you to quickly search for and add emojis to your editor.
+|-
+|[https://github.com/uphy/obsidian-reminder '''Obsidian Reminder''']
+|Adds a feature to manage markdown TODOs with reminder.
+|-
+|[https://github.com/vrtmrz/obsidian-tagfolder '''Tag Folder''']
+|Shows your tags as like as though they are folders.
+|-
+|[https://github.com/phibr0/obsidian-dictionary '''Obsidian Dictionary''']
+|Adds a Dictionary to Obsidian.
+|-
+|[https://github.com/visini/obsidian-icons-plugin '''Obsidian Icons''']
+|Add icons to your Obsidian. Includes [https://remixicon.com/ Remix Icon] and [https://fontawesome.com/ Font Awesome (Free)].
+|-
+|[https://github.com/TfTHacker/obsidian42-jump-to-date '''Jump To Date''']
+|Quickly navigate to a Daily Notes Page using a popup calendar from the ribbon or with a form that you type in a natural language date expression.
+|-
+|[https://github.com/nothingislost/obsidian-hover-editor '''Hover Editor''']
+|Enhances the core "Page Preview" plugin by turning the hover popover into a full featured editor instance.
 |}
-
 
 If you have any issues with the plugins mentioned above or would like another plugin to be supported by the theme [https://github.com/damiankorcz/Obsidian-Prism/issues Submit an Issue] regarding it.
