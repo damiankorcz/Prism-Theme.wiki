@@ -4,17 +4,16 @@
 > [Changelog](https://github.com/damiankorcz/Prism-Theme/wiki/Changelog) <br/>
 
 ## 🪄 Style Settings Options
+### 🎨 Appearance
+> [Accent Colors and Styles](https://github.com/damiankorcz/Prism-Theme/wiki/Accent-Colors-and-Styles) <br/>
+> [Background Options](https://github.com/damiankorcz/Prism-Theme/wiki/Background-Options) <br/>
+> [Graph Color Customisation](https://github.com/damiankorcz/Prism-Theme/wiki/Graph-Color-Customisation) <br/>
+
 ### 📝 Editor
-> [Fonts](https://github.com/damiankorcz/Prism-Theme/wiki/Fonts) <br/>
 > [Headers](https://github.com/damiankorcz/Prism-Theme/wiki/Headers) <br/>
 > [Mark Highlight](https://github.com/damiankorcz/Prism-Theme/wiki/Mark-Highlight) <br/>
 
-### 🕸️ Graph View
-> [Graph Color Customisation](https://github.com/damiankorcz/Prism-Theme/wiki/Graph-Color-Customisation) <br/>
-
 ### 👆 User Interface
-> [Accent Colors and Styles](https://github.com/damiankorcz/Prism-Theme/wiki/Accent-Colors-and-Styles) <br/>
-> [Background Options](https://github.com/damiankorcz/Prism-Theme/wiki/Background-Options) <br/>
 > [Window Adjustments](https://github.com/damiankorcz/Prism-Theme/wiki/Window-Adjustments) <br/>
 > [Sidebar Elements](https://github.com/damiankorcz/Prism-Theme/wiki/Sidebar-Elements) <br/>
 > [Titlebar](https://github.com/damiankorcz/Prism-Theme/wiki/Titlebar) <br/>
@@ -23,6 +22,8 @@
 
 ### 🔌 Plugins
 > [Kanban](https://github.com/damiankorcz/Prism-Theme/wiki/Kanban) <br/>
-> [Advanced Tables](https://github.com/damiankorcz/Prism-Theme/wiki/Advanced-Tables)
+> [Advanced Tables](https://github.com/damiankorcz/Prism-Theme/wiki/Advanced-Tables) <br/>
+> [Icon Folder]() <br/>
+> [Icons]() <br/>
 
-### 🪠 Feature Toggles
+### [🪠 Feature Toggles]()
