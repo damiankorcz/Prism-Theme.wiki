@@ -98,16 +98,16 @@
 ! style="text-align:center;"|'''Screenshot'''
 |-
 ! style="text-align:center;"|'''Custom'''
-! style="text-align:center;"|[[|alt=]]
+! style="text-align:center;"|[[|alt=Custom]]
 |-
 ! style="text-align:center;"|'''Dark'''
-! style="text-align:center;"|[[|alt=]]
+! style="text-align:center;"|[[|alt=Dark]]
 |-
 ! style="text-align:center;"|'''Light'''
-! style="text-align:center;"|[[|alt=]]
+! style="text-align:center;"|[[|alt=Light]]
 |-
 ! style="text-align:center;"|'''Accent Color'''
-! style="text-align:center;"|[[|alt=]]
+! style="text-align:center;"|[[|alt=Accent Color]]
 |-
 |}
 
