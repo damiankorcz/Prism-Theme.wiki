@@ -1,4 +1,25 @@
 = Light/Dark Theme =
+== Color Scheme ==
+{|
+! Codename !! Light Variant!! Dark Variant
+|-
+! style="text-align:center;"|Bird
+! style="text-align:center;"|[[https://raw.githubusercontent.com/damiankorcz/Prism-Theme/main/assets/screenshots/Colour%20Scheme%201%20-%20Swan.png|alt=Swan|center]]<br />Swan
+! style="text-align:center;"|[[https://raw.githubusercontent.com/damiankorcz/Prism-Theme/main/assets/screenshots/Colour%20Scheme%201%20-%20Raven.png|alt=Raven|center]]<br />Raven
+|-
+! style="text-align:center;"|Coffee
+! style="text-align:center;"|[[https://raw.githubusercontent.com/damiankorcz/Prism-Theme/main/assets/screenshots/Colour%20Scheme%202%20-%20Latte.png|alt=Latte|center]]<br />Latte
+! style="text-align:center;"|[[https://raw.githubusercontent.com/damiankorcz/Prism-Theme/main/assets/screenshots/Colour%20Scheme%202%20-%20Mocha.png|alt=Mocha|center]]<br />Mocha
+|-
+! style="text-align:center;"|Flower
+! style="text-align:center;"|[[https://raw.githubusercontent.com/damiankorcz/Prism-Theme/main/assets/screenshots/Colour%20Scheme%203%20-%20Periwinkle.png|alt=Periwinkle|center]]<br />Periwinkle
+! style="text-align:center;"|[[https://raw.githubusercontent.com/damiankorcz/Prism-Theme/main/assets/screenshots/Colour%20Scheme%203%20-%20Indigo.png|alt=Indigo|center]]<br />Indigo
+|-
+! style="text-align:center;"|Tree
+! style="text-align:center;"|[[https://raw.githubusercontent.com/damiankorcz/Prism-Theme/main/assets/screenshots/Colour%20Scheme%204%20-%20Pistachio.png|alt=Pistachio|center]]<br />Pistachio
+! style="text-align:center;"|[[https://raw.githubusercontent.com/damiankorcz/Prism-Theme/main/assets/screenshots/Colour%20Scheme%204%20-%20Pine.png|alt=Pine|center]]<br />Pine
+|}
+
 == Accent Style ==
 {|
 |colspan="2"|'''Description'''
