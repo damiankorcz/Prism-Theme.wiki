@@ -23,7 +23,7 @@
 ### 🔌 Plugins
 > [Kanban](https://github.com/damiankorcz/Prism-Theme/wiki/Kanban) <br/>
 > [Advanced Tables](https://github.com/damiankorcz/Prism-Theme/wiki/Advanced-Tables) <br/>
-> [Icon Folder]() <br/>
-> [Icons]() <br/>
+> [Icon Folder](https://github.com/damiankorcz/Prism-Theme/wiki/Icon-Folder) <br/>
+> [Icons](https://github.com/damiankorcz/Prism-Theme/wiki/Icons) <br/>
 
-### [🪠 Feature Toggles]()
+### [🪠 Feature Toggles](https://github.com/damiankorcz/Prism-Theme/wiki/Feature-Toggles)
