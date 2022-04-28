@@ -1,1 +1,1 @@
-All Prism Versions and their changelogs can be found in the repositories Releases section found here: https://github.com/damiankorcz/Prism-Theme/releases
+All Prism Versions and their changelogs can be found in the Release section of the Repository: https://github.com/damiankorcz/Prism-Theme/releases
