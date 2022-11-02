@@ -1,9 +1,1 @@
-{|
-! style="text-align:center;"|= Welcome to the Prism Theme wiki! =
-|-
-! Last updated: v1.5.2 (Currently being updated for v2.0.0+. Come back in a few days 🙂)
-|-
-|[[https://raw.githubusercontent.com/damiankorcz/Obsidian-Prism/main/assets/screenshots/Community%20Themes%20Screenshot.png|alt=Prism Header Image]]
-|-
-! style="text-align:center;"|== Use the sidebar navigation to explore all of the options available in the theme. ==
-|}
+Work in progress
