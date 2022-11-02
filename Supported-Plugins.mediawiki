@@ -20,9 +20,6 @@
 |[https://github.com/mgmeyers/obsidian-kanban '''Kanban''']
 |Create markdown-backed Kanban boards in Obsidian.
 |-
-|[https://github.com/OfficerHalf/obsidian-collapse-all '''Collapse All''']
-|Adds a button to close or open all folders in the File Explorer.
-|-
 |[https://github.com/pjeby/quick-explorer '''Quick Explorer''']
 |Menu-based and keyboard-friendly Explorer in the Titlebar.
 |-
@@ -49,9 +46,6 @@
 |-
 |[https://github.com/oliveryh/obsidian-emoji-toolbar '''Emoji Toolbar''']
 |Allows you to quickly search for and add emojis to your editor.
-|-
-|[https://github.com/uphy/obsidian-reminder '''Obsidian Reminder''']
-|Adds a feature to manage markdown TODOs with reminder.
 |-
 |[https://github.com/vrtmrz/obsidian-tagfolder '''Tag Folder''']
 |Shows your tags as like as though they are folders.
