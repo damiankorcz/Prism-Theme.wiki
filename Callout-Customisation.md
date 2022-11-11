@@ -1,5 +1,5 @@
 # 🗒️ CSS Snippet Example
-In order to customise the Callouts colours in Prism you need to create a CSS Snippet. Here is a template to use for this:
+In order to customise the Callouts colour in Prism, you need to create a CSS Snippet. Here is a template to use for this:
 
 ```css
 .callout[data-callout="note"] .callout-title {
