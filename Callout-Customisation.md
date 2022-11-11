@@ -1,0 +1,69 @@
+# 🗒️ CSS Snippet Example
+In order to customise the Callouts colours in Prism you need to create a CSS Snippet. Here is a template to use for this:
+
+```css
+.callout[data-callout="note"] .callout-title {
+    color: var(--color-grey-text);
+    background-color: var(--color-grey-base);
+    border-color: var(--color-grey-tint);
+}
+
+.callout[data-callout="note"] .callout-icon .svg-icon {
+    color: var(--color-grey-text);
+}
+
+.callout[data-callout="note"] .callout-content {
+    background-color: hsla(var(--color-grey-base-hsl) / var(--callout-background-alpha));
+    border-color: var(--color-grey-tint);
+}
+```
+# 🎨 Available Preset Colour Options
+Each variable `var()` used has the following colour options:
+- `red`
+- `orange`
+- `yellow`
+- `green`
+- `mint`
+- `cyan`
+- `blue`
+- `purple`
+- `pink`
+- `grey`
+
+*e.g. You can change this variable `var(--color-grey-tint)` to `var(--color-red-tint)`. Note that the colour names need to be all lower case!*
+
+You can also use your own colours if the default presets don't suit your use case! You can replace the `var()` with any currently supported CSS Colour model (e.g. RGB, RGBA, HSL, HSLA, HEX, etc)
+
+# 🎯 Targeting the Callout to Customise
+
+You can target any of the official Callout options:
+- `note` (Uses Grey by default)
+- `abstract`, `summary`, `tldr` (Use Cyan by default)
+- `info`, `todo` (Use Blue by default)
+- `tip`, `hint`, `important` (Use Mint by default)
+- `success`, `check`, `done` (Use Green by default)
+- `question`, `help`, `faq` (Use Yellow by default)
+- `warning`, `caution`, `attention` (Use Orange by default)
+- `failure`, `fail`, `missing` (Use Red by default)
+- `danger`, `error` (Use Red by default)
+- `bug` (Uses Pink by default)
+- `example` (Uses Purple by default)
+- `quote`, `cite` (Uses Grey by default)
+
+Or you can create your own!
+
+To target one of the options above or your custom one, change the `.callout[data-callout="note"]` section in the CSS Snippet Example above to another callout type.<br>
+*e.g. `.callout[data-callout="important"]` or `.callout[data-callout="bug"]`.*
+
+# 💫 Changing the Callout Icon
+
+In order to customise the icon used by the callout, you can use the following snippet with the icon name of your choice. <br>
+The list of available icons can be found here: https://lucide.dev/ <br>
+Simply replace `flower` with the name displayed under the icon you want to use.
+
+```css
+.callout[data-callout="note"] {
+    --callout-icon: flower;
+}
+```
+Note that you will have to reopen the file to see the icon update!
