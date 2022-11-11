@@ -3,5 +3,5 @@
 > [Supported Plugins](https://github.com/damiankorcz/Prism-Theme/wiki/Supported-Plugins) <br/>
 > [Changelog](https://github.com/damiankorcz/Prism-Theme/wiki/Changelog) <br/>
 
-# 📝 FAQ and Guides
+# 📝 Guides
 > 
