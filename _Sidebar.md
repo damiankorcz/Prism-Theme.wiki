@@ -5,4 +5,4 @@
 
 # 📝 Guides
 > [Callout Customisation](https://github.com/damiankorcz/Prism-Theme/wiki/Callout-Customisation) <br>
-> [Vault Icon Customisation](https://github.com/damiankorcz/Prism-Theme/wiki/Vault-Icon-Customisation) <br>
+> [Vault Banner Icon Customisation](https://github.com/damiankorcz/Prism-Theme/wiki/Vault-Banner-Icon-Customisation) <br>
