@@ -32,7 +32,9 @@ Each variable `var()` used has the following colour options:
 
 *e.g. You can change this variable `var(--color-grey-tint)` to `var(--color-red-tint)`. Note that the colour names need to be all lower case!*
 
-You can also use your own colours if the default presets don't suit your use case! You can replace the `var()` with any currently supported CSS Colour model (e.g. RGB, RGBA, HSL, HSLA, HEX, etc)
+The benefit of using the preset colours is that they all adapt to the different colour schemes available and will always look right!
+
+If you still want to customise the colours further, you can use your own colours! Simply replace the `var()` with any currently supported CSS Colour model (e.g. RGB, RGBA, HSL, HSLA, HEX, etc).
 
 # 🎯 Targeting the Callout to Customise
 
