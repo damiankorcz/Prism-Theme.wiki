@@ -4,5 +4,6 @@
 > [Changelog](https://github.com/damiankorcz/Prism-Theme/wiki/Changelog) <br>
 
 # 📝 Guides
+> [Frequently Asked Questions](https://github.com/damiankorcz/Prism-Theme/wiki/Frequently-Asked-Questions)
 > [Callout Customisation](https://github.com/damiankorcz/Prism-Theme/wiki/Callout-Customisation) <br>
 > [Vault Banner Icon Customisation](https://github.com/damiankorcz/Prism-Theme/wiki/Vault-Banner-Icon-Customisation) <br>
