@@ -2,17 +2,17 @@
 In order to customise the Callouts colour in Prism, you need to create a CSS Snippet. Here is a template to use for this:
 
 ```css
-.callout[data-callout="note"] .callout-title {
+.callout[data-callout="note"] > .callout-title {
     color: var(--color-grey-text);
     background-color: var(--color-grey-base);
     border-color: var(--color-grey-tint);
 }
 
-.callout[data-callout="note"] .callout-icon .svg-icon {
+.callout[data-callout="note"] > .callout-title .callout-icon .svg-icon {
     color: var(--color-grey-text);
 }
 
-.callout[data-callout="note"] .callout-content {
+.callout[data-callout="note"] > .callout-content {
     background-color: hsla(var(--color-grey-base-hsl) / var(--callout-background-alpha));
     border-color: var(--color-grey-tint);
 }
