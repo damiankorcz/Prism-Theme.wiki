@@ -69,3 +69,38 @@ Simply replace `flower` with the name displayed under the icon you want to use.
 }
 ```
 Note that you will have to reopen the file to see the icon update!
+
+# 📄 Example of a Custom Callout
+Here is an example of how to style a custom callout called `nature`. Add the following into a CSS Snippet and enable it.
+
+```css
+.callout[data-callout="nature"] > .callout-title {
+    color: var(--color-green-text);
+    background-color: var(--color-green-base);
+    border-color: var(--color-green-tint);
+}
+
+.callout[data-callout="nature"] > .callout-title .callout-icon .svg-icon {
+    color: var(--color-green-text);
+}
+
+.callout[data-callout="nature"] > .callout-content {
+    background-color: hsla(var(--color-green-base-hsl) / var(--callout-background-alpha));
+    border-color: var(--color-green-tint);
+}
+
+.callout[data-callout="nature"] {
+    --callout-icon: trees;
+}
+```
+
+Use the following Markdown to initiate the custom callout:
+
+```markdown
+> [!nature]-
+> This is a custom callout
+```
+
+This should be the result:
+
+![Custom Nature Callout Screenshot](https://user-images.githubusercontent.com/7290097/201960062-d8ed30b1-e6d1-40af-ac37-63f25de5e888.png)
