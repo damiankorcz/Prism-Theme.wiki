@@ -2,17 +2,17 @@
 In order to customise the Callouts colour in Prism, you need to create a CSS Snippet. Here is a template to use for this:
 
 ```css
-.callout[data-callout="note"] > .callout-title {
+.prism-theme .callout[data-callout="note"] > .callout-title {
     color: var(--color-grey-text);
     background-color: var(--color-grey-base);
     border-color: var(--color-grey-tint);
 }
 
-.callout[data-callout="note"] > .callout-title .callout-icon .svg-icon {
+.prism-theme .callout[data-callout="note"] > .callout-title .callout-icon .svg-icon {
     color: var(--color-grey-text);
 }
 
-.callout[data-callout="note"] > .callout-content {
+.prism-theme .callout[data-callout="note"] > .callout-content {
     background-color: hsla(var(--color-grey-base-hsl) / var(--callout-background-alpha));
     border-color: var(--color-grey-tint);
 }
@@ -74,23 +74,24 @@ Note that you will have to reopen the file to see the icon update!
 Here is an example of how to style a custom callout called `nature`. Add the following into a CSS Snippet and enable it.
 
 ```css
-.callout[data-callout="nature"] > .callout-title {
+.prism-theme .callout[data-callout="nature"] > .callout-title {
     color: var(--color-green-text);
     background-color: var(--color-green-base);
     border-color: var(--color-green-tint);
 }
 
-.callout[data-callout="nature"] > .callout-title .callout-icon .svg-icon {
+.prism-theme .callout[data-callout="nature"] > .callout-title .callout-icon .svg-icon {
     color: var(--color-green-text);
 }
 
-.callout[data-callout="nature"] > .callout-content {
+.prism-theme .callout[data-callout="nature"] > .callout-content {
     background-color: hsla(var(--color-green-base-hsl) / var(--callout-background-alpha));
     border-color: var(--color-green-tint);
 }
 
 .callout[data-callout="nature"] {
     --callout-icon: trees;
+    --callout-color: 0, 255, 0; /* Default colour customisation option used by Obsidian for Callouts. Comma separated RGB values is the format used. Keep this as a fallback when switching to another theme. */
 }
 ```
 
