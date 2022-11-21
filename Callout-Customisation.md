@@ -13,7 +13,7 @@ In order to customise the Callouts colour in Prism, you need to create a CSS Sni
 }
 
 .prism-theme .callout[data-callout="note"] > .callout-content {
-    background-color: hsla(var(--color-grey-base-hsl) / var(--callout-background-alpha));
+    background-color: hsla(var(--color-grey-base-hsl), var(--callout-background-alpha));
     border-color: var(--color-grey-tint);
 }
 ```
@@ -85,7 +85,7 @@ Here is an example of how to style a custom callout called `nature`. Add the fol
 }
 
 .prism-theme .callout[data-callout="nature"] > .callout-content {
-    background-color: hsla(var(--color-green-base-hsl) / var(--callout-background-alpha));
+    background-color: hsla(var(--color-green-base-hsl), var(--callout-background-alpha));
     border-color: var(--color-green-tint);
 }
 
