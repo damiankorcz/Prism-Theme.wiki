@@ -7,4 +7,4 @@
 > [Frequently Asked Questions](https://github.com/damiankorcz/Prism-Theme/wiki/Frequently-Asked-Questions) <br>
 > [Callout Customisation](https://github.com/damiankorcz/Prism-Theme/wiki/Callout-Customisation) <br>
 > [Vault Banner Icon Customisation](https://github.com/damiankorcz/Prism-Theme/wiki/Vault-Banner-Icon-Customisation) <br>
-> [Mark Highlight System Usage](https://github.com/damiankorcz/Prism-Theme/wiki/Mark-Highlight-System-Usage) <br>
+> [Mark Highlight System Usage](https://github.com/damiankorcz/Prism-Theme/wiki/Mark-Highlight-System-Guide) <br>
