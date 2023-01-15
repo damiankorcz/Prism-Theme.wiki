@@ -5,7 +5,7 @@ Obsidian doesn't have a native highlighting option (mostly due to staying compli
 Here is an example showcasing a simple use case for the Mark Highlights, highlighting some text in Red:
 
 ```html
-<mark class="red">This Highlighted text is Red</mark>
+<mark class="red">This highlighted text is Red</mark>
 ```
 
 Resulting in the following styling:
