@@ -8,3 +8,4 @@
 > [Callout Customisation](https://github.com/damiankorcz/Prism-Theme/wiki/Callout-Customisation) <br>
 > [Vault Banner Icon Customisation](https://github.com/damiankorcz/Prism-Theme/wiki/Vault-Banner-Icon-Customisation) <br>
 > [Mark Highlight System Guide](https://github.com/damiankorcz/Prism-Theme/wiki/Mark-Highlight-System-Guide) <br>
+> [Creating a Custom Color Scheme CSS Snippet](https://github.com/damiankorcz/Prism-Theme/wiki/Creating-a-Custom-Colour-Scheme-CSS-Snippet)
