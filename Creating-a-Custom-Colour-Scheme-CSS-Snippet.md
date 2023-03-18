@@ -1,5 +1,5 @@
 # 🤔 How do I enable this feature? 
-Starting with the Prism 3.2.1 update, there is now an option to select the `Custom` option in the Colour Schemes property in Style Settings, which doesn't load any native colour variables, allowing you to provide your own using a CSS snippet.
+Starting with the Prism 3.2.1 update, there is now an option to select the `Custom` option in the Colour Schemes property in Style Settings, which doesn't load any native colour variables, allowing you to provide your own using a CSS snippet. To create a CSS Snippet follow the official Obsidian help page regarding it: [LINK](https://help.obsidian.md/Extending+Obsidian/CSS+snippets)
 
 The option can be selected in `Style Settings -> Prism Theme -> Appearance -> Accent, Color Schemes and Style -> Light / Dark Theme -> Color Scheme`.
 
