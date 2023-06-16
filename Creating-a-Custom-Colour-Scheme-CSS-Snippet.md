@@ -20,7 +20,8 @@ Examples of the native Colour Schemes and the currently available variables can 
 [Bird Colour Scheme - Swan / Raven](https://github.com/damiankorcz/Prism-Theme/blob/main/src/scss/Color%20Schemes/colorSchemeBird.scss) <br>
 [Coffee Colour Scheme - Latte / Mocha](https://github.com/damiankorcz/Prism-Theme/blob/main/src/scss/Color%20Schemes/colorSchemeCoffee.scss) <br>
 [Flower Colour Scheme - Periwinkle / Indigo](https://github.com/damiankorcz/Prism-Theme/blob/main/src/scss/Color%20Schemes/colorSchemeFlower.scss) <br>
-[Tree Colour Scheme - Pistachio / Pine](https://github.com/damiankorcz/Prism-Theme/blob/main/src/scss/Color%20Schemes/colorSchemeTree.scss)
+[Tree Colour Scheme - Pistachio / Pine](https://github.com/damiankorcz/Prism-Theme/blob/main/src/scss/Color%20Schemes/colorSchemeTree.scss) <br>
+[Fruit Colour Scheme - Peach / Cherry](https://github.com/damiankorcz/Prism-Theme/blob/main/src/scss/Color%20Schemes/colorSchemeFruit.scss)
 
 **Note:** You will have to provide all of the variables listed in the native Colour Schemes for your Custom CSS Snippet since none of them are provided with the `Custom` option selected. Pay close attention to the comments in the files above to understand what the variables are used for.
 
