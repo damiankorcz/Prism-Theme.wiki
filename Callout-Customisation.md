@@ -17,6 +17,8 @@ In order to customise the Callouts colour in Prism, you need to create a CSS Sni
     border-color: var(--color-grey-tint);
 }
 ```
+You can also add `.theme-light` or `.theme-dark` at the very start (no spaces; just right against `.prism-theme` if you want to customise light and dark themes separately.
+
 # 🎨 Available Preset Colour Options
 Each variable `var()` used has the following colour options:
 - `red`
