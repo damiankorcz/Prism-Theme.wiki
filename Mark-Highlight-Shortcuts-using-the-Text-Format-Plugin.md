@@ -1,44 +1,11 @@
+This guide was originally provided by [@ShahriarKh](https://github.com/damiankorcz/Prism-Theme/issues/149).
 
-Steps:
-1. Install [Obsidian Text Foramt](https://github.com/Benature/obsidian-text-format) plugin
-2. Use this script to generate a list of wanted mark styles:
-```js
-const colors = [
-  { class: "", name: "Accent" },
-  { class: "red", name: "Red" },
-  { class: "orange", name: "Orange" },
-  { class: "yellow", name: "Yellow" },
-  { class: "green", name: "Green" },
-  { class: "mint", name: "Mint" },
-  { class: "cyan", name: "Cyan" },
-  { class: "blue", name: "Blue" },
-  { class: "purple", name: "Purple" },
-  { class: "pink", name: "Pink" },
-  { class: "grey", name: "Gray" },
-];
-const styles = [
-  { class: "mark-default", name: "Default" },
-  { class: "mark-border", name: "Border" },
-  { class: "mark-filled", name: "Filled" },
-  { class: "mark-borderandfilled", name: "Border and Filled" },
-];
-const textStyles = [
-  { class: "mark-text-default", name: "Default Text" },
-  { class: "mark-text-color", name: "Colored Text" },
-];
+# 🤔 How do I set this up?
+1. Install [Obsidian Text Format](https://github.com/Benature/obsidian-text-format) plugin.
+2. Use one of the following `.json` files for the list of wanted mark styles:
+- [Basic (Recommended for best cross theme compatibility)](https://github.com/damiankorcz/Prism-Theme/blob/main/assets/docs/Mark%20Highlights%20for%20Text%20Format%20-%20Basic.json)
+- [All Available Options (Ability to select different visual and text styles for each colour)](https://github.com/damiankorcz/Prism-Theme/blob/main/assets/docs/Mark%20Highlights%20for%20Text%20Format%20-%20All.json)
 
-for (let color of colors) {
-  for (let style of styles) {
-    for (let textStyle of textStyles) {
-      console.log(`{
-        "name": "Mark: ${color.name} - ${style.name} - ${textStyle.name}",
-        "prefix": "<mark class=\\"${color.class} ${style.class} ${textStyle.class}\\">",
-        "suffix": "</mark>"
-      },`);
-    }
-  }
-}
-```
 3. Open `.obsidian/plugins/obsidian-text-format/data.json` and add the styles:
 ```json
 {
@@ -63,4 +30,10 @@ for (let color of colors) {
 ]
 }
 ```
-4. 🛩 Restart Obsidian and Enjoy!
+**Note:** If the `data.json` file isn't there, go to Obsidian -> Settings -> `Text Format` tab under `Community plugins` in the sidebar -> Toggle one of the options On/Off which should cause the plugin to generate the `data.json` file.
+
+4. 🛩 Restart Obsidian and Enjoy! You should now be able to find each option using the Command Palette.
+
+https://github.com/damiankorcz/Prism-Theme/assets/7290097/07c57398-fd41-41ec-a6ff-641f28d847bc
+
+
