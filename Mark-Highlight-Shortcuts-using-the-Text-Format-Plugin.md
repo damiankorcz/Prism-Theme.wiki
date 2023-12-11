@@ -1,8 +1,8 @@
 This guide was originally provided by [@ShahriarKh](https://github.com/damiankorcz/Prism-Theme/issues/149).
 
 # 🤔 How do I set this up?
-1. Install [Obsidian Text Format](https://github.com/Benature/obsidian-text-format) plugin.
-2. Use one of the following `.json` files for the list of wanted mark styles:
+1. Install [Obsidian Text Format](https://github.com/Benature/obsidian-text-format) plugin via Obsidian's Community Plugins store.
+2. Use one of the following `.json` files for the list of mark styles options:
 - [Basic (Recommended for best cross theme compatibility)](https://github.com/damiankorcz/Prism-Theme/blob/main/assets/docs/Mark%20Highlights%20for%20Text%20Format%20-%20Basic.json)
 - [All Available Options (Ability to select different visual and text styles for each colour)](https://github.com/damiankorcz/Prism-Theme/blob/main/assets/docs/Mark%20Highlights%20for%20Text%20Format%20-%20All.json)
 
