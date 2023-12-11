@@ -10,3 +10,6 @@
 > [📑 Mark Highlight System Guide](https://github.com/damiankorcz/Prism-Theme/wiki/Mark-Highlight-System-Guide) <br>
 > [🏳️‍🌈 Creating a Custom Colour Scheme CSS Snippet](https://github.com/damiankorcz/Prism-Theme/wiki/Creating-a-Custom-Colour-Scheme-CSS-Snippet) <br>
 > [👀 Focused Mode Guide](https://github.com/damiankorcz/Prism-Theme/wiki/Focused-Mode-Guide)
+
+# 🧩 Community Addons
+> [📑 Mark Highlight Shortcuts using the Text Format Plugin](https://github.com/damiankorcz/Prism-Theme/wiki/Mark-Highlight-Shortcuts-using-the-Text-Format-Plugin)
