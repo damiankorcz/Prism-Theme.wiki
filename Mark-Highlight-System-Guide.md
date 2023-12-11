@@ -87,6 +87,8 @@ Resulting in the following styling:
 ![Unspecified Colour Mark Highlight with the Filled Style Option and Default Text Color Preset](https://user-images.githubusercontent.com/7290097/205740924-aacdba4f-50d3-4fd4-b8e5-ccb607b6542d.png)
 
 
+# 📑Mark Highlight Shortcuts using the Text Format Plugin
+Courtesy of [@ShahriarKh](https://github.com/damiankorcz/Prism-Theme/issues/149), a guide on how to do this is available here: <br>https://github.com/damiankorcz/Prism-Theme/wiki/Mark-Highlight-Shortcuts-using-the-Text-Format-Plugin
 
 
 
