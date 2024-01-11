@@ -10,7 +10,7 @@ This guide was originally provided by [@ShahriarKh](https://github.com/damiankor
 ```json
 {
   ...other options
-  "wrapperList": [
+  "WrapperList": [
     {
       "name": "Mark: Accent - Default - Default Text",
       "prefix": "<mark class=\" mark-default mark-text-default\">",
