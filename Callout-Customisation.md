@@ -1,5 +1,15 @@
+# ⚠️ Important
+Prism Callouts are customised slightly differently to how you would [normally do so in vanilla Obsidian](https://help.obsidian.md/Editing+and+formatting/Callouts#Customize+callouts).
+
+Due to it being requested, you can now use [Prism Callouts as a CSS snippet]() and have them work in other themes.<br>
+**Note that [Style Settings Plugin](https://obsidian.md/plugins?id=obsidian-style-settings) is required for the snippet.**
+
+If you do use the snippet, you can keep it on at all times when switching to and from Prism. If you are using Prism and the Prism Callouts snippet is on, it will simply ignore it since the same code is also found in the theme.
+
+I would advise you do the following customisations in their own [CSS Snippet](https://help.obsidian.md/Extending+Obsidian/CSS+snippets).
+
 # 🗒️ CSS Snippet Example
-In order to customise the Callouts colour in Prism, you need to create a CSS Snippet. Here is a template to use for this:
+Use this template when using the Prism theme only:
 
 ```css
 .prism-theme:not(.pt-disable-callout-styling) .callout[data-callout="note"] > .callout-title {
@@ -17,7 +27,27 @@ In order to customise the Callouts colour in Prism, you need to create a CSS Sni
     border-color: var(--color-grey-tint);
 }
 ```
-You can also add `.theme-light` or `.theme-dark` at the very start (no spaces; just right against `.prism-theme` if you want to customise light and dark themes separately.
+
+Use this template when using the [Prism Callout Snippet]():
+
+```css
+.prism-callout .callout[data-callout="note"] > .callout-title {
+    color: var(--color-grey-text);
+    background-color: var(--color-grey-base);
+    border-color: var(--color-grey-tint);
+}
+
+.prism-callout .callout[data-callout="note"] > .callout-title .callout-icon .svg-icon {
+    color: var(--color-grey-text);
+}
+
+.prism-callout .callout[data-callout="note"] > .callout-content {
+    background-color: hsla(var(--color-grey-base-hsl), var(--callout-background-alpha));
+    border-color: var(--color-grey-tint);
+}
+```
+
+You can also add `.theme-light` or `.theme-dark` at the very start (no spaces; just right against `.prism-theme`/`.prism-callout` if you want to customise light and dark themes separately.
 
 # 🎨 Available Preset Colour Options
 Each variable `var()` used has the following colour options:
@@ -62,7 +92,8 @@ To target one of the options above or your custom one, change the `.callout[data
 # 💫 Changing the Callout Icon
 
 In order to customise the icon used by the callout, you can use the following snippet with the icon name of your choice. <br>
-The list of available icons can be found here: https://lucide.dev/ <br>
+The list of available icons can be found here: https://lucide.dev/
+
 Simply replace `flower` with the name displayed under the icon you want to use.
 
 ```css
@@ -72,21 +103,23 @@ Simply replace `flower` with the name displayed under the icon you want to use.
 ```
 Note that you will have to reopen the file to see the icon update!
 
-# 📄 Example of a Custom Callout
+# 📄 Custom Callout Example
 Here is an example of how to style a custom callout called `nature`. Add the following into a CSS Snippet and enable it.
 
+Use this template when using the Prism theme only:
+
 ```css
-.prism-theme .callout[data-callout="nature"] > .callout-title {
+.prism-theme:not(.pt-disable-callout-styling) .callout[data-callout="nature"] > .callout-title {
     color: var(--color-green-text);
     background-color: var(--color-green-base);
     border-color: var(--color-green-tint);
 }
 
-.prism-theme .callout[data-callout="nature"] > .callout-title .callout-icon .svg-icon {
+.prism-theme:not(.pt-disable-callout-styling) .callout[data-callout="nature"] > .callout-title .callout-icon .svg-icon {
     color: var(--color-green-text);
 }
 
-.prism-theme .callout[data-callout="nature"] > .callout-content {
+.prism-theme:not(.pt-disable-callout-styling) .callout[data-callout="nature"] > .callout-content {
     background-color: hsla(var(--color-green-base-hsl), var(--callout-background-alpha));
     border-color: var(--color-green-tint);
 }
@@ -94,6 +127,30 @@ Here is an example of how to style a custom callout called `nature`. Add the fol
 .callout[data-callout="nature"] {
     --callout-icon: trees;
     --callout-color: 0, 255, 0; /* Default colour customisation option used by Obsidian for Callouts. Comma separated RGB values is the format used. Keep this as a fallback when switching to another theme. */
+}
+```
+
+Use this template when using the [Prism Callout Snippet]():
+
+```css
+.prism-callout .callout[data-callout="nature"] > .callout-title {
+    color: var(--color-green-text);
+    background-color: var(--color-green-base);
+    border-color: var(--color-green-tint);
+}
+
+.prism-callout .callout[data-callout="nature"] > .callout-title .callout-icon .svg-icon {
+    color: var(--color-green-text);
+}
+
+.prism-callout .callout[data-callout="nature"] > .callout-content {
+    background-color: hsla(var(--color-green-base-hsl), var(--callout-background-alpha));
+    border-color: var(--color-green-tint);
+}
+
+.callout[data-callout="nature"] {
+    --callout-icon: trees;
+    --callout-color: 0, 255, 0; /* Default colour customisation option used by Obsidian for Callouts. Comma separated RGB values is the format used. Keep this as a fallback when switching to another theme and have the Prism Callout CSS snippet disabled. */
 }
 ```
 
