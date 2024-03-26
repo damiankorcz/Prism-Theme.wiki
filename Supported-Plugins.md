@@ -28,6 +28,7 @@ These plugins have been checked to work correctly and have been styled for the t
 | [**Recent Files**](https://github.com/tgrosinger/recent-files-obsidian) | Displays a list of most recently opened files in the sidebar. Optionally include paths of files which should be excluded from the list. |
 | [**File Tree Alternative**](https://github.com/ozntel/file-tree-alternative) | Alternative File Explorer with separated Folder and File views. |
 | [**Settings Search**](https://github.com/valentine195/obsidian-settings-search) | Adds a global search bar for the Obsidian settings. |
+| [**DataLoom**](https://github.com/trey-wallis/obsidian-dataloom) | Allows you to create databases similar to [Notion.so](https://notion.so/). |
 
 
 If you have any issues with the plugins mentioned above or would like another plugin to be supported by the theme, [Submit an Issue](https://github.com/damiankorcz/Obsidian-Prism/issues) regarding it.
