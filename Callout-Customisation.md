@@ -2,7 +2,8 @@
 Prism Callouts are customised slightly differently to how you would [normally do so in vanilla Obsidian](https://help.obsidian.md/Editing+and+formatting/Callouts#Customize+callouts).
 
 Due to it being requested, you can now use [Prism Callouts as a CSS snippet]() and have them work in other themes.<br>
-**Note that [Style Settings Plugin](https://obsidian.md/plugins?id=obsidian-style-settings) is required for the snippet.**
+
+**Note that [Style Settings Plugin](https://obsidian.md/plugins?id=obsidian-style-settings) is required for the snippet. It allows for the `.prism-callout` class to be added when the snippet is enabled, serving as an identifier when you create customisations to only apply when the snippet is on.**
 
 If you do use the snippet, you can keep it on at all times when switching to and from Prism. If you are using Prism and the Prism Callouts snippet is on, it will simply ignore it since the same code is also found in the theme.
 
