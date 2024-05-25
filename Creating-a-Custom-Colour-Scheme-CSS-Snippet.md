@@ -23,7 +23,11 @@ Examples of the native Colour Schemes and the currently available variables can 
 [Tree Colour Scheme - Pistachio / Pine](https://github.com/damiankorcz/Prism-Theme/blob/main/src/scss/Color%20Schemes/colorSchemeTree.scss) <br>
 [Fruit Colour Scheme - Peach / Cherry](https://github.com/damiankorcz/Prism-Theme/blob/main/src/scss/Color%20Schemes/colorSchemeFruit.scss)
 
-**Note:** You will have to provide all of the variables listed in the native Colour Schemes for your Custom CSS Snippet since none of them are provided with the `Custom` option selected. Pay close attention to the comments in the files above to understand what the variables are used for.
+**⚠️Note:** You will have to provide all of the variables listed in the native Colour Schemes for your Custom CSS Snippet since none of them are provided with the `Custom` option selected. Pay close attention to the comments in the files above to understand what the variables are used for.
+
+Also, by default the `Custom` option uses [Bird Colour Scheme - Swan / Raven](https://github.com/damiankorcz/Prism-Theme/blob/main/src/scss/Color%20Schemes/colorSchemeBird.scss) variables to prevent issues such as this one: [#158](https://github.com/damiankorcz/Prism-Theme/issues/158)
+
+The `Custom` colour scheme then functions as an override for those values once selected as the colour scheme in Prism's Style Settings.
 
 # 🕳️🐇 Further Customisation
 If you want to dive deeper into customising what the colours (and other variables) are used for around the theme, you can take a look into the file below and see what native variables I overwrite and what custom variables I use around the theme:<br>
